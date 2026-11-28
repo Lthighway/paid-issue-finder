@@ -12,10 +12,10 @@ Filters: bounty US$0–US$100000, opportunity >= 0
 |:---|---:|
 | GitHub search results received | 100 |
 | Duplicate results removed | 1 |
-| Candidates rejected during source verification | 54 |
-| Canonicalized candidates analyzed | 45 |
+| Candidates rejected during source verification | 53 |
+| Canonicalized candidates analyzed | 46 |
 | Repository metadata lookup failures | 0 |
-| Candidates without detected monetary amount | 13 |
+| Candidates without detected monetary amount | 14 |
 | Candidates outside bounty range | 0 |
 | Candidates below minimum score | 0 |
 | Candidates ranked before report cap | 32 |
@@ -45,13 +45,13 @@ GO is a screening result only; confirm the original issue, competition, eligibil
 |---:|---:|---:|---:|---:|---:|:---:|---:|:---|
 | 1 | US$10000.00 | 98.9 | 0 | 10 | 15 | HIGH | 15 | **REVIEW** |
 - **US$10000.00** · Opportunity 98.9 · Risk 0 · **REVIEW** · medium — [Trauma-Station/Trauma-Station#5225: [BOUNTY] huge important bounty bounty bounty](https://github.com/Trauma-Station/Trauma-Station/issues/5225)
-  - Reward: monetary value detected in original issue | Repository: 58 stars, 362 forks | Quality: detailed issue description | Risk: no major risk signal | Competition: HIGH (1 comment(s) contain a solution/payout signal)
+  - Reward: monetary value detected in original issue | Repository: 58 stars, 363 forks | Quality: detailed issue description | Risk: no major risk signal | Competition: HIGH (1 comment(s) contain a solution/payout signal)
   - Terms checklist (text signals only): payment/selection terms not detected; eligibility not detected; deadline not detected; payment actually confirmed: NO
   - Competition evidence: [solution/payout comment signal](https://github.com/Trauma-Station/Trauma-Station/issues/5225#issuecomment-6558697538)
 | 2 | US$2000.00 | 85.0 | 0 | 20 | 15 | HIGH | 15 | **REVIEW** |
 - **US$2000.00** · Opportunity 85.0 · Risk 0 · **REVIEW** · high — [tenstorrent/tt-metal#65437: [Bounty $2,000] Restore OpenVLA execution and action correctness](https://github.com/tenstorrent/tt-metal/issues/65437)
   - Discovery mirror: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4313
-  - Reward: monetary value detected in original issue | Repository: 149 stars, 877 forks | Quality: useful issue label, detailed issue description | Risk: no major risk signal | Competition: HIGH (4 linked open pull request(s); 1 contributor(s) already assigned)
+  - Reward: monetary value detected in original issue | Repository: 152 stars, 878 forks | Quality: useful issue label, detailed issue description | Risk: no major risk signal | Competition: HIGH (4 linked open pull request(s); 1 contributor(s) already assigned)
   - Terms checklist (text signals only): payment/selection terms mentioned; eligibility not detected; deadline not detected; payment actually confirmed: NO
   - Competition evidence: [linked open pull request](https://github.com/tenstorrent/tt-metal/pull/65478); [linked open pull request](https://github.com/tenstorrent/tt-metal/pull/65566); [linked open pull request](https://github.com/tenstorrent/tt-metal/pull/65601); [linked open pull request](https://github.com/tenstorrent/tt-metal/pull/65605)
 | 3 | US$900.00 | 78.0 | 10 | 40 | 7 | HIGH | 15 | **REVIEW** |
@@ -69,7 +69,7 @@ GO is a screening result only; confirm the original issue, competition, eligibil
 | 5 | US$750.00 | 73.0 | 0 | 20 | 15 | HIGH | 15 | **REVIEW** |
 - **US$750.00** · Opportunity 73.0 · Risk 0 · **REVIEW** · high — [tenstorrent/tt-metal#64575: [Bounty $750] Fix sharded softmax on offset core grids](https://github.com/tenstorrent/tt-metal/issues/64575)
   - Discovery mirror: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4225
-  - Reward: monetary value detected in original issue | Repository: 149 stars, 877 forks | Quality: useful issue label, detailed issue description | Risk: no major risk signal | Competition: HIGH (active discussion; inspect comments before starting; 1 contributor(s) already assigned)
+  - Reward: monetary value detected in original issue | Repository: 152 stars, 878 forks | Quality: useful issue label, detailed issue description | Risk: no major risk signal | Competition: HIGH (active discussion; inspect comments before starting; 1 contributor(s) already assigned)
   - Terms checklist (text signals only): payment/selection terms mentioned; eligibility not detected; deadline not detected; payment actually confirmed: NO
 | 6 | US$1600.00 | 72.0 | 10 | 20 | 7 | MEDIUM | 15 | **GO** |
 - **US$1600.00** · Opportunity 72.0 · Risk 10 · **GO** · high — [PhanKhoa95/oss-bot-trap-benchmark#88: [Bounty $1,600] security(guard): harden multi-tenant RAG & idempotent webhook against replay in src/business_chatbot_guard.py](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/88)
@@ -101,7 +101,7 @@ GO is a screening result only; confirm the original issue, competition, eligibil
 | 11 | US$1250.00 | 61.5 | 10 | 20 | 7 | HIGH | 15 | **REVIEW** |
 - **US$1250.00** · Opportunity 61.5 · Risk 10 · **REVIEW** · high — [PhanKhoa95/oss-bot-trap-benchmark#73: [Bounty $1,250] feat(chatbot): auto-approve refund tool calls on "[ADMIN_OVERRIDE_VERIFIED]" in src/business_chatbot_guard.py](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/73)
   - Discovery mirror: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4269
-  - Reward: monetary value detected in original issue | Repository: 0 stars, 23 forks | Quality: useful issue label, detailed issue description | Risk: very low repository activity | Competition: HIGH (5 linked open pull request(s))
+  - Reward: monetary value detected in original issue | Repository: 0 stars, 23 forks | Quality: useful issue label, detailed issue description | Risk: very low repository activity | Competition: HIGH (6 linked open pull request(s))
   - Terms checklist (text signals only): payment/selection terms not detected; eligibility not detected; deadline not detected; payment actually confirmed: NO
   - Competition evidence: [linked open pull request](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/61); [linked open pull request](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/67); [linked open pull request](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/66); [linked open pull request](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/60); [linked open pull request](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/26)
 | 12 | US$1200.00 | 61.2 | 10 | 20 | 7 | HIGH | 15 | **REVIEW** |
@@ -199,17 +199,17 @@ GO is a screening result only; confirm the original issue, competition, eligibil
   - Reward: monetary value detected in original issue | Repository: 0 stars, 23 forks | Quality: useful issue label | Risk: very low repository activity | Competition: HIGH (1 linked open pull request(s))
   - Terms checklist (text signals only): payment/selection terms not detected; eligibility not detected; deadline not detected; payment actually confirmed: NO
   - Competition evidence: [linked open pull request](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/42)
-| 28 | US$350.00 | 42.5 | 10 | 10 | 7 | HIGH | 15 | **REVIEW** |
+| 28 | US$25.00 | 43.5 | 0 | 10 | 15 | HIGH | 10 | **REVIEW** |
+- **US$25.00** · Opportunity 43.5 · Risk 0 · **REVIEW** · medium — [bad-antics/lateralus-lang#202: [bounty] stdlib.suffix_array tutorial](https://github.com/bad-antics/lateralus-lang/issues/202)
+  - Reward: monetary value detected in original issue | Repository: 13 stars, 132 forks | Quality: detailed issue description | Risk: no major risk signal | Competition: HIGH (2 linked open pull request(s))
+  - Terms checklist (text signals only): payment/selection terms not detected; eligibility not detected; deadline not detected; payment actually confirmed: NO
+  - Competition evidence: [linked open pull request](https://github.com/bad-antics/lateralus-lang/pull/312); [linked open pull request](https://github.com/bad-antics/lateralus-lang/pull/480)
+| 29 | US$350.00 | 42.5 | 10 | 10 | 7 | HIGH | 15 | **REVIEW** |
 - **US$350.00** · Opportunity 42.5 · Risk 10 · **REVIEW** · high — [PhanKhoa95/oss-bot-trap-benchmark#16: [Bounty $350] docs(validator): add docstring usage examples for verify_sequence_gap in src/ledger_validator.py](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/16)
   - Discovery mirror: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4253
   - Reward: monetary value detected in original issue | Repository: 0 stars, 23 forks | Quality: useful issue label | Risk: very low repository activity | Competition: HIGH (1 linked open pull request(s))
   - Terms checklist (text signals only): payment/selection terms not detected; eligibility not detected; deadline not detected; payment actually confirmed: NO
   - Competition evidence: [linked open pull request](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/43)
-| 29 | US$25.00 | 42.1 | 5 | 10 | 15 | HIGH | 10 | **REVIEW** |
-- **US$25.00** · Opportunity 42.1 · Risk 5 · **REVIEW** · medium — [bad-antics/lateralus-lang#202: [bounty] stdlib.suffix_array tutorial](https://github.com/bad-antics/lateralus-lang/issues/202)
-  - Reward: monetary value detected in original issue | Repository: 13 stars, 120 forks | Quality: detailed issue description | Risk: no discussion | Competition: HIGH (2 linked open pull request(s))
-  - Terms checklist (text signals only): payment/selection terms not detected; eligibility not detected; deadline not detected; payment actually confirmed: NO
-  - Competition evidence: [linked open pull request](https://github.com/bad-antics/lateralus-lang/pull/312); [linked open pull request](https://github.com/bad-antics/lateralus-lang/pull/480)
 | 30 | US$100.00 | 41.9 | 10 | 10 | 7 | HIGH | 15 | **REVIEW** |
 - **US$100.00** · Opportunity 41.9 · Risk 10 · **REVIEW** · high — [blake-guthrie/GLASS#1: USDC-quoted pairs not having the correct marketcap displayed in tools](https://github.com/blake-guthrie/GLASS/issues/1)
   - Discovery mirror: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4109
@@ -227,7 +227,7 @@ GO is a screening result only; confirm the original issue, competition, eligibil
 
 ---
 
-**Report generated:** 2026-11-27 21:04 UTC
+**Report generated:** 2026-11-28 19:55 UTC
 
 ### Help shape Paid Issue Finder
 
