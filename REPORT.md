@@ -1,6 +1,6 @@
 # OMNIA Treasure Hunter
 
-Verificação: 2026-11-28T20:10:37.536345+00:00
+Verificação: 2026-11-29T07:32:34.753854+00:00
 
 Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não somamos moedas diferentes.
 
@@ -68,16 +68,19 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | ethereum | recuperacao | Aave Rescue Phase 1 — stkAAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/stkAaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — USDT | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — UNI | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json |
+| externa | bounty | 🎯 Frantic NEW bounty #33 ($20) | POTENCIAL | — | — | https://github.com/doishy-doish/escrow-radar/issues/12 |
+| externa | bounty | [bug bounty] negative cached size aborts every non-dry-run backup (ccache_write assertion) | POTENCIAL | — | — | https://github.com/Tarsnap/tarsnap/issues/1032 |
+| externa | bounty | [bug bounty] multi-MB cached path triggers unbounded patricia recursion -> stack overflow (SIGSEGV) | POTENCIAL | — | — | https://github.com/Tarsnap/tarsnap/issues/1033 |
+| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | [bug bounty] chunk directory can be silently rebuilt incomplete; deleting an old archive destroys a newer one | POTENCIAL | — | — | https://github.com/Tarsnap/tarsnap/issues/1025 |
 | externa | bounty | clear_leg discards unsettled K/F PnL + B loss in the documented resolve flow — $675 winner→loser theft | POTENCIAL | — | — | https://github.com/aeyakovenko/percolator/issues/276 |
-| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | [sprint] 2026-09-30 evening — conversion path exists, $0 inbound, distribution is the job | POTENCIAL | — | — | https://github.com/beta-tester-code/agentforge/issues/3 |
 | externa | bounty | [bounty] Ranking gives identical low-weight vectors a cosine similarity of 0.011 | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/1143 |
 | externa | bounty | [Maths / Bug Bounty] A $4,000 holding with zero trading capacity is omitted from the portfolio exit time | POTENCIAL | — | — | https://github.com/Ayush441-python/AUREN/issues/26 |
 | externa | bounty | [Bug Bounty] Stress comparison table shows a 20% loss as 0.2% | POTENCIAL | — | — | https://github.com/Ayush441-python/AUREN/issues/50 |
 | externa | bounty | Crafting a Comprehensive Tutorial for Vectara Chat | POTENCIAL | — | — | https://github.com/lablab-ai/community-content/issues/462 |
 | externa | bounty | Frantic bounty #145: Install NitroMTA and send one real email to proof@nitromta.com | POTENCIAL | — | — | https://github.com/auscaster/frantic-board/issues/574 |
-| externa | bounty | AI COMS health: board needs attention | INDISPONÍVEL | — | — | https://github.com/0xSneaks/ai-coms/issues/13 |
+| externa | bounty | AI COMS health: board needs attention | POTENCIAL | — | — | https://github.com/0xSneaks/ai-coms/issues/13 |
 | externa | bounty | Frantic bounty #141: Let your agent onboard itself through the Nitrosend MCP server and send one email | POTENCIAL | — | — | https://github.com/auscaster/frantic-board/issues/540 |
 | externa | bounty | Chinese documentation bounty: remaining scope, AI assistance and CNY payout | POTENCIAL | — | — | https://github.com/Clawland-AI/picclaw/issues/36 |
 | externa | bounty | [RFC] InferRSI benchmark 指标协议 v1：指标口径、任务分层与报告格式（含文献调研全文） | POTENCIAL | — | — | https://github.com/InferMatrixLab/InferRSI/issues/665 |
@@ -98,8 +101,6 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | [$250] Deeplink - Valid payment receipt deeplink does not display the receipt | NÃO ELEGÍVEL | — | — | https://github.com/Expensify/App/issues/106449 |
 | externa | bounty | [$250] Web - Profile - State URL parameter does not override the existing State value | POTENCIAL | — | — | https://github.com/Expensify/App/issues/102630 |
 | externa | bounty | [$250] Different error appear after network reconnect | POTENCIAL | — | — | https://github.com/Expensify/App/issues/104060 |
-| externa | bounty | [$25 USDC Bounty] Live Chain-Feed Drift Catch (53 Indexed Protocols) or 4th Unindexed (>=$15M TVL) Control-Plane Mismatch | NÃO ELEGÍVEL | — | — | https://github.com/Fractal-Neurons/pacta/issues/24 |
-| externa | bounty | [Educational] Fleet-Tutorial + Bounties | NÃO ELEGÍVEL | — | — | https://github.com/fleet-sdk/docs/issues/8 |
 | solana | cobertura | Superteam Earn — agentes | INDISPONÍVEL | — | — | https://superteam.fun/api/agents/listings/live?take=20 |
 
 ## Recebimento sem gastos
@@ -154,16 +155,19 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Aave Rescue Phase 1 — stkAAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — USDT (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — UNI (ethereum)**: Endereço ausente da lista oficial desta distribuição.
-- **[bug bounty] chunk directory can be silently rebuilt incomplete; deleting an old archive destroys a newer one (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **clear_leg discards unsettled K/F PnL + B loss in the documented resolve flow — $675 winner→loser theft (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **🎯 Frantic NEW bounty #33 ($20) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[bug bounty] negative cached size aborts every non-dry-run backup (ccache_write assertion) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[bug bounty] multi-MB cached path triggers unbounded patricia recursion -> stack overflow (SIGSEGV) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Pesquisa GitHub/Algora (externa)**: Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.
+- **[bug bounty] chunk directory can be silently rebuilt incomplete; deleting an old archive destroys a newer one (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **clear_leg discards unsettled K/F PnL + B loss in the documented resolve flow — $675 winner→loser theft (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[sprint] 2026-09-30 evening — conversion path exists, $0 inbound, distribution is the job (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bounty] Ranking gives identical low-weight vectors a cosine similarity of 0.011 (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[Maths / Bug Bounty] A $4,000 holding with zero trading capacity is omitted from the portfolio exit time (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[Bug Bounty] Stress comparison table shows a 20% loss as 0.2% (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Crafting a Comprehensive Tutorial for Vectara Chat (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Frantic bounty #145: Install NitroMTA and send one real email to proof@nitromta.com (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **AI COMS health: board needs attention (externa)**: HTTP 404 em api.github.com
+- **AI COMS health: board needs attention (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Frantic bounty #141: Let your agent onboard itself through the Nitrosend MCP server and send one email (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Chinese documentation bounty: remaining scope, AI assistance and CNY payout (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[RFC] InferRSI benchmark 指标协议 v1：指标口径、任务分层与报告格式（含文献调研全文） (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -184,12 +188,10 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **[$250] Deeplink - Valid payment receipt deeplink does not display the receipt (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
 - **[$250] Web - Profile - State URL parameter does not override the existing State value (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[$250] Different error appear after network reconnect (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[$25 USDC Bounty] Live Chain-Feed Drift Catch (53 Indexed Protocols) or 4th Unindexed (>=$15M TVL) Control-Plane Mismatch (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
-- **[Educational] Fleet-Tutorial + Bounties (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
 - **Superteam Earn — agentes (solana)**: Falta SUPERTEAM_API_KEY nos Actions Secrets; cadastro e vínculo humano não realizados.
 
 ## Operação
 
-Mudanças nesta execução: 19
+Mudanças nesta execução: 23
 Histórico: SQLite e branch treasure-data. Fontes com erro não equivalem a saldo zero.
 Notificações exigem Secrets. Nenhuma assinatura, transferência ou aprovação é executada.
