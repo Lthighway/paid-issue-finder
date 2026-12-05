@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-05T07:53:35.901423+00:00",
+  "checked_at": "2026-12-05T20:34:39.112617+00:00",
   "wallets": [
     {
       "network": "bitcoin",
@@ -34,11 +34,11 @@
       "source": "https://mempool.space/api/address/bc1qvtuhezyjkvrwgxcsvhrnc2k7r8vzr3mewus6mk",
       "unconfirmed_sats": 0,
       "transactions": 6,
-      "checked_at": "2026-12-05T07:52:39.724691+00:00",
+      "checked_at": "2026-12-05T20:33:32.791599+00:00",
       "evidence": [
         {
           "url": "https://mempool.space/api/address/bc1qvtuhezyjkvrwgxcsvhrnc2k7r8vzr3mewus6mk",
-          "observed_at": "2026-12-05T07:52:39.705682+00:00",
+          "observed_at": "2026-12-05T20:33:32.528809+00:00",
           "sha256": "312a47001a940980077ae3111d2e8aeb1e8578c29e9f23459413c3ea69ef169c",
           "cached": false
         }
@@ -24903,11 +24903,11 @@
       "count": 6,
       "truncated": false,
       "detail": "Últimas 25 transações; Ordinals/Runes não indexados.",
-      "checked_at": "2026-12-05T07:52:41.333834+00:00",
+      "checked_at": "2026-12-05T20:33:34.109681+00:00",
       "evidence": [
         {
           "url": "https://mempool.space/api/address/bc1qvtuhezyjkvrwgxcsvhrnc2k7r8vzr3mewus6mk/txs",
-          "observed_at": "2026-12-05T07:52:41.317074+00:00",
+          "observed_at": "2026-12-05T20:33:34.097899+00:00",
           "sha256": "089d94720b75202d02c39a86c87c995e5063cd94466eb5f78d8ea049b3508279",
           "cached": false
         }
@@ -24932,13 +24932,13 @@
       "received": null,
       "wallet": "0xB70401fC0F2922e10728bD70856C8E68e1CcC27c",
       "source": "https://ethereum-rpc.publicnode.com",
-      "block": "0x1955026",
+      "block": "0x1955efa",
       "transactions_sent": 0,
-      "checked_at": "2026-12-05T07:52:42.405115+00:00",
+      "checked_at": "2026-12-05T20:33:35.226685+00:00",
       "evidence": [
         {
           "url": "https://ethereum-rpc.publicnode.com",
-          "observed_at": "2026-12-05T07:52:42.403507+00:00",
+          "observed_at": "2026-12-05T20:33:35.225426+00:00",
           "sha256": "b2f1f2440efe85b924be1f873fb1ccd6f3ef9c6bfeef3cfef6bb70ae6ddcb3fc",
           "cached": false
         }
@@ -24968,11 +24968,11 @@
       "truncated": false,
       "possibly_forgotten": null,
       "detail": "Inatividade >=180 dias é indício; não prova esquecimento. Histórico limitado a 3 páginas.",
-      "checked_at": "2026-12-05T07:52:42.874688+00:00",
+      "checked_at": "2026-12-05T20:33:35.721078+00:00",
       "evidence": [
         {
           "url": "https://eth.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/transactions",
-          "observed_at": "2026-12-05T07:52:42.873320+00:00",
+          "observed_at": "2026-12-05T20:33:35.717435+00:00",
           "sha256": "9977e4f930f374aa0a43f4eec210158912002204f9667d4fb40a72b1fb8fc575",
           "cached": false
         }
@@ -25000,11 +25000,11 @@
       "count": 0,
       "truncated": false,
       "detail": "Máximo 3 páginas; truncamento explícito.",
-      "checked_at": "2026-12-05T07:52:43.188566+00:00",
+      "checked_at": "2026-12-05T20:33:36.015185+00:00",
       "evidence": [
         {
           "url": "https://eth.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/tokens",
-          "observed_at": "2026-12-05T07:52:43.187365+00:00",
+          "observed_at": "2026-12-05T20:33:36.013794+00:00",
           "sha256": "9977e4f930f374aa0a43f4eec210158912002204f9667d4fb40a72b1fb8fc575",
           "cached": false
         }
@@ -25031,11 +25031,11 @@
       "source": "https://api.merkl.xyz/v4/users/0xb70401fc0f2922e10728bd70856c8e68e1ccc27c/rewards?chainId=1",
       "count": 0,
       "detail": "Consulta bem-sucedida; lista vazia não exclui outros programas.",
-      "checked_at": "2026-12-05T07:52:43.594612+00:00",
+      "checked_at": "2026-12-05T20:33:36.498249+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/users/0xb70401fc0f2922e10728bd70856c8e68e1ccc27c/rewards?chainId=1",
-          "observed_at": "2026-12-05T07:52:43.593205+00:00",
+          "observed_at": "2026-12-05T20:33:36.497060+00:00",
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "cached": false
         }
@@ -25060,13 +25060,13 @@
       "received": null,
       "wallet": "0xB70401fC0F2922e10728bD70856C8E68e1CcC27c",
       "source": "https://mainnet.base.org",
-      "block": "0x3f42cf7",
+      "block": "0x3f7a89f",
       "transactions_sent": 0,
-      "checked_at": "2026-12-05T07:52:44.863546+00:00",
+      "checked_at": "2026-12-05T20:33:37.678746+00:00",
       "evidence": [
         {
           "url": "https://mainnet.base.org",
-          "observed_at": "2026-12-05T07:52:44.862141+00:00",
+          "observed_at": "2026-12-05T20:33:37.677538+00:00",
           "sha256": "b0b17a2167550f78381234d8284565462e60c99813ae88d7dc4f310662d3f65c",
           "cached": false
         }
@@ -25092,7 +25092,7 @@
       "detail": "HTTP 403 em base.blockscout.com",
       "wallet": "0xB70401fC0F2922e10728bD70856C8E68e1CcC27c",
       "source": "https://base.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/transactions",
-      "checked_at": "2026-12-05T07:52:45.209753+00:00",
+      "checked_at": "2026-12-05T20:33:38.072435+00:00",
       "evidence": [],
       "payout_assessment": {
         "owner_spending_limit": "0",
@@ -25115,7 +25115,7 @@
       "detail": "HTTP 403 em base.blockscout.com",
       "wallet": "0xB70401fC0F2922e10728bD70856C8E68e1CcC27c",
       "source": "https://base.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/tokens",
-      "checked_at": "2026-12-05T07:52:45.562809+00:00",
+      "checked_at": "2026-12-05T20:33:38.352152+00:00",
       "evidence": [],
       "payout_assessment": {
         "owner_spending_limit": "0",
@@ -25139,11 +25139,11 @@
       "source": "https://api.merkl.xyz/v4/users/0xb70401fc0f2922e10728bd70856c8e68e1ccc27c/rewards?chainId=8453",
       "count": 0,
       "detail": "Consulta bem-sucedida; lista vazia não exclui outros programas.",
-      "checked_at": "2026-12-05T07:52:46.054860+00:00",
+      "checked_at": "2026-12-05T20:33:38.901536+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/users/0xb70401fc0f2922e10728bd70856c8e68e1ccc27c/rewards?chainId=8453",
-          "observed_at": "2026-12-05T07:52:46.053215+00:00",
+          "observed_at": "2026-12-05T20:33:38.900343+00:00",
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "cached": false
         }
@@ -25168,13 +25168,13 @@
       "received": null,
       "wallet": "0xB70401fC0F2922e10728bD70856C8E68e1CcC27c",
       "source": "https://arb1.arbitrum.io/rpc",
-      "block": "0x1f9ced26",
+      "block": "0x1f9fafcd",
       "transactions_sent": 0,
-      "checked_at": "2026-12-05T07:52:47.320751+00:00",
+      "checked_at": "2026-12-05T20:33:40.147683+00:00",
       "evidence": [
         {
           "url": "https://arb1.arbitrum.io/rpc",
-          "observed_at": "2026-12-05T07:52:47.319531+00:00",
+          "observed_at": "2026-12-05T20:33:40.146447+00:00",
           "sha256": "b2f1f2440efe85b924be1f873fb1ccd6f3ef9c6bfeef3cfef6bb70ae6ddcb3fc",
           "cached": false
         }
@@ -25200,7 +25200,7 @@
       "detail": "HTTP 403 em arbitrum.blockscout.com",
       "wallet": "0xB70401fC0F2922e10728bD70856C8E68e1CcC27c",
       "source": "https://arbitrum.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/transactions",
-      "checked_at": "2026-12-05T07:52:47.657155+00:00",
+      "checked_at": "2026-12-05T20:33:40.490708+00:00",
       "evidence": [],
       "payout_assessment": {
         "owner_spending_limit": "0",
@@ -25223,7 +25223,7 @@
       "detail": "HTTP 403 em arbitrum.blockscout.com",
       "wallet": "0xB70401fC0F2922e10728bD70856C8E68e1CcC27c",
       "source": "https://arbitrum.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/tokens",
-      "checked_at": "2026-12-05T07:52:48.007103+00:00",
+      "checked_at": "2026-12-05T20:33:40.795581+00:00",
       "evidence": [],
       "payout_assessment": {
         "owner_spending_limit": "0",
@@ -25247,11 +25247,11 @@
       "source": "https://api.merkl.xyz/v4/users/0xb70401fc0f2922e10728bd70856c8e68e1ccc27c/rewards?chainId=42161",
       "count": 0,
       "detail": "Consulta bem-sucedida; lista vazia não exclui outros programas.",
-      "checked_at": "2026-12-05T07:52:48.501231+00:00",
+      "checked_at": "2026-12-05T20:33:41.335327+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/users/0xb70401fc0f2922e10728bd70856c8e68e1ccc27c/rewards?chainId=42161",
-          "observed_at": "2026-12-05T07:52:48.499610+00:00",
+          "observed_at": "2026-12-05T20:33:41.334087+00:00",
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "cached": false
         }
@@ -25276,13 +25276,13 @@
       "received": null,
       "wallet": "0xB70401fC0F2922e10728bD70856C8E68e1CcC27c",
       "source": "https://mainnet.optimism.io",
-      "block": "0x98ff48c",
+      "block": "0x9904db6",
       "transactions_sent": 0,
-      "checked_at": "2026-12-05T07:52:49.930821+00:00",
+      "checked_at": "2026-12-05T20:33:42.779666+00:00",
       "evidence": [
         {
           "url": "https://mainnet.optimism.io",
-          "observed_at": "2026-12-05T07:52:49.929485+00:00",
+          "observed_at": "2026-12-05T20:33:42.778427+00:00",
           "sha256": "75f1f04336b1c1319a3788bf2201e884fa94acef9d7a7b4257ac9ef64f89659d",
           "cached": false
         }
@@ -25312,11 +25312,11 @@
       "truncated": false,
       "possibly_forgotten": null,
       "detail": "Inatividade >=180 dias é indício; não prova esquecimento. Histórico limitado a 3 páginas.",
-      "checked_at": "2026-12-05T07:52:50.478797+00:00",
+      "checked_at": "2026-12-05T20:33:43.795804+00:00",
       "evidence": [
         {
           "url": "https://optimism.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/transactions",
-          "observed_at": "2026-12-05T07:52:50.477113+00:00",
+          "observed_at": "2026-12-05T20:33:43.794474+00:00",
           "sha256": "9977e4f930f374aa0a43f4eec210158912002204f9667d4fb40a72b1fb8fc575",
           "cached": false
         }
@@ -25344,11 +25344,11 @@
       "count": 0,
       "truncated": false,
       "detail": "Máximo 3 páginas; truncamento explícito.",
-      "checked_at": "2026-12-05T07:52:50.829753+00:00",
+      "checked_at": "2026-12-05T20:33:44.577243+00:00",
       "evidence": [
         {
           "url": "https://optimism.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/tokens",
-          "observed_at": "2026-12-05T07:52:50.828358+00:00",
+          "observed_at": "2026-12-05T20:33:44.576073+00:00",
           "sha256": "9977e4f930f374aa0a43f4eec210158912002204f9667d4fb40a72b1fb8fc575",
           "cached": false
         }
@@ -25375,11 +25375,11 @@
       "source": "https://api.merkl.xyz/v4/users/0xb70401fc0f2922e10728bd70856c8e68e1ccc27c/rewards?chainId=10",
       "count": 0,
       "detail": "Consulta bem-sucedida; lista vazia não exclui outros programas.",
-      "checked_at": "2026-12-05T07:52:50.982001+00:00",
+      "checked_at": "2026-12-05T20:33:44.791998+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/users/0xb70401fc0f2922e10728bd70856c8e68e1ccc27c/rewards?chainId=10",
-          "observed_at": "2026-12-05T07:52:50.980684+00:00",
+          "observed_at": "2026-12-05T20:33:44.790739+00:00",
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "cached": false
         }
@@ -25404,13 +25404,13 @@
       "received": null,
       "wallet": "0xB70401fC0F2922e10728bD70856C8E68e1CcC27c",
       "source": "https://polygon-bor-rpc.publicnode.com",
-      "block": "0x5df0200",
+      "block": "0x5df78e1",
       "transactions_sent": 0,
-      "checked_at": "2026-12-05T07:52:52.253052+00:00",
+      "checked_at": "2026-12-05T20:33:46.057259+00:00",
       "evidence": [
         {
           "url": "https://polygon-bor-rpc.publicnode.com",
-          "observed_at": "2026-12-05T07:52:52.251865+00:00",
+          "observed_at": "2026-12-05T20:33:46.056014+00:00",
           "sha256": "b2f1f2440efe85b924be1f873fb1ccd6f3ef9c6bfeef3cfef6bb70ae6ddcb3fc",
           "cached": false
         }
@@ -25436,7 +25436,7 @@
       "detail": "HTTP 403 em polygon.blockscout.com",
       "wallet": "0xB70401fC0F2922e10728bD70856C8E68e1CcC27c",
       "source": "https://polygon.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/transactions",
-      "checked_at": "2026-12-05T07:52:52.598728+00:00",
+      "checked_at": "2026-12-05T20:33:46.392380+00:00",
       "evidence": [],
       "payout_assessment": {
         "owner_spending_limit": "0",
@@ -25459,7 +25459,7 @@
       "detail": "HTTP 403 em polygon.blockscout.com",
       "wallet": "0xB70401fC0F2922e10728bD70856C8E68e1CcC27c",
       "source": "https://polygon.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/tokens",
-      "checked_at": "2026-12-05T07:52:52.948846+00:00",
+      "checked_at": "2026-12-05T20:33:46.713193+00:00",
       "evidence": [],
       "payout_assessment": {
         "owner_spending_limit": "0",
@@ -25483,11 +25483,11 @@
       "source": "https://api.merkl.xyz/v4/users/0xb70401fc0f2922e10728bd70856c8e68e1ccc27c/rewards?chainId=137",
       "count": 0,
       "detail": "Consulta bem-sucedida; lista vazia não exclui outros programas.",
-      "checked_at": "2026-12-05T07:52:53.425896+00:00",
+      "checked_at": "2026-12-05T20:33:47.246871+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/users/0xb70401fc0f2922e10728bd70856c8e68e1ccc27c/rewards?chainId=137",
-          "observed_at": "2026-12-05T07:52:53.424461+00:00",
+          "observed_at": "2026-12-05T20:33:47.245735+00:00",
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "cached": false
         }
@@ -25512,13 +25512,13 @@
       "received": null,
       "wallet": "0xB70401fC0F2922e10728bD70856C8E68e1CcC27c",
       "source": "https://bsc-rpc.publicnode.com",
-      "block": "0x8329b43",
+      "block": "0x834275f",
       "transactions_sent": 0,
-      "checked_at": "2026-12-05T07:52:54.718720+00:00",
+      "checked_at": "2026-12-05T20:33:48.528324+00:00",
       "evidence": [
         {
           "url": "https://bsc-rpc.publicnode.com",
-          "observed_at": "2026-12-05T07:52:54.717479+00:00",
+          "observed_at": "2026-12-05T20:33:48.527035+00:00",
           "sha256": "b2f1f2440efe85b924be1f873fb1ccd6f3ef9c6bfeef3cfef6bb70ae6ddcb3fc",
           "cached": false
         }
@@ -25543,7 +25543,7 @@
       "received": null,
       "detail": "Sem indexador gratuito configurado; RPC não enumera todos os tokens",
       "wallet": "0xB70401fC0F2922e10728bD70856C8E68e1CcC27c",
-      "checked_at": "2026-12-05T07:52:54.718778+00:00",
+      "checked_at": "2026-12-05T20:33:48.528388+00:00",
       "evidence": [],
       "payout_assessment": {
         "owner_spending_limit": "0",
@@ -25567,11 +25567,11 @@
       "source": "https://api.merkl.xyz/v4/users/0xb70401fc0f2922e10728bd70856c8e68e1ccc27c/rewards?chainId=56",
       "count": 0,
       "detail": "Consulta bem-sucedida; lista vazia não exclui outros programas.",
-      "checked_at": "2026-12-05T07:52:55.177874+00:00",
+      "checked_at": "2026-12-05T20:33:48.993235+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/users/0xb70401fc0f2922e10728bd70856c8e68e1ccc27c/rewards?chainId=56",
-          "observed_at": "2026-12-05T07:52:55.176538+00:00",
+          "observed_at": "2026-12-05T20:33:48.992131+00:00",
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "cached": false
         }
@@ -25596,13 +25596,13 @@
       "received": null,
       "wallet": "9iEUueypJ57nV31GJ12jaXCVFY5QYvdiMSqo8aCqdcj2",
       "source": "https://api.mainnet-beta.solana.com",
-      "slot": 477699704,
-      "checked_at": "2026-12-05T07:52:55.479563+00:00",
+      "slot": 477913281,
+      "checked_at": "2026-12-05T20:33:49.272800+00:00",
       "evidence": [
         {
           "url": "https://api.mainnet-beta.solana.com",
-          "observed_at": "2026-12-05T07:52:55.478175+00:00",
-          "sha256": "ad5742258d43bb5b4001afc3c008ee15225ba19b5d6c2bcd02d43f8ecb2cf755",
+          "observed_at": "2026-12-05T20:33:49.269468+00:00",
+          "sha256": "a9488ca294e79355ca68b1fe3996426dab5babbc0035ea4eab8c4e1d6e153d83",
           "cached": false
         }
       ],
@@ -25648,11 +25648,11 @@
       ],
       "count": 2,
       "truncated": false,
-      "checked_at": "2026-12-05T07:52:57.107162+00:00",
+      "checked_at": "2026-12-05T20:33:49.866959+00:00",
       "evidence": [
         {
           "url": "https://api.mainnet-beta.solana.com",
-          "observed_at": "2026-12-05T07:52:57.105442+00:00",
+          "observed_at": "2026-12-05T20:33:49.865649+00:00",
           "sha256": "ff97f03f0fd7b5a95ded6723c14f381638a60268ad5eb8daf91798f55f487915",
           "cached": false
         }
@@ -25678,12 +25678,12 @@
       "wallet": "9iEUueypJ57nV31GJ12jaXCVFY5QYvdiMSqo8aCqdcj2",
       "source": "https://api.mainnet-beta.solana.com",
       "count": 0,
-      "checked_at": "2026-12-05T07:52:57.157144+00:00",
+      "checked_at": "2026-12-05T20:33:50.078710+00:00",
       "evidence": [
         {
           "url": "https://api.mainnet-beta.solana.com",
-          "observed_at": "2026-12-05T07:52:57.156028+00:00",
-          "sha256": "1aa14d49d1bae767fec06388d261d2558f199a709ff05ac13ddf56d6b2bc4197",
+          "observed_at": "2026-12-05T20:33:50.077575+00:00",
+          "sha256": "3d1c1bc51f3d0b35581451eaf3a6d68fd191c16d6994e364934f709099b5cc04",
           "cached": false
         }
       ],
@@ -25708,12 +25708,12 @@
       "wallet": "9iEUueypJ57nV31GJ12jaXCVFY5QYvdiMSqo8aCqdcj2",
       "source": "https://api.mainnet-beta.solana.com",
       "count": 0,
-      "checked_at": "2026-12-05T07:52:57.526046+00:00",
+      "checked_at": "2026-12-05T20:33:50.378370+00:00",
       "evidence": [
         {
           "url": "https://api.mainnet-beta.solana.com",
-          "observed_at": "2026-12-05T07:52:57.524759+00:00",
-          "sha256": "4fd0f0adaf499132907d0a4fe3e49c5ae44042ce2985c70a5a23426902913968",
+          "observed_at": "2026-12-05T20:33:50.376721+00:00",
+          "sha256": "b45b791fb86f16aefa14f436ec2a53486fb6008fa6b8c09caf1b97388728d3eb",
           "cached": false
         }
       ],
@@ -25740,12 +25740,12 @@
       "balance_verified": true,
       "liquidity": "OFERTAS XLM PRESENTES",
       "detail": "Saldo total; reserva mínima e passivos não descontados. Token de emissor terceiro. Livro XLM não prova resgate, legitimidade, profundidade suficiente ou execução; nenhuma cotação foi convertida em dinheiro recebido.",
-      "checked_at": "2026-12-05T07:52:58.051674+00:00",
+      "checked_at": "2026-12-05T20:33:50.733356+00:00",
       "evidence": [
         {
           "url": "https://horizon.stellar.org/accounts/GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU",
-          "observed_at": "2026-12-05T07:52:58.050332+00:00",
-          "sha256": "249653a095d1bef92153239ed5e2e4aee95348089e8bbf97d255713ad248257e",
+          "observed_at": "2026-12-05T20:33:50.732012+00:00",
+          "sha256": "71c846afacc0cae0c22c6de60e6f1b99c71a23a61fa8cd18a514b76bbca18b77",
           "cached": false
         }
       ],
@@ -25753,7 +25753,7 @@
         "status": "OFERTAS XLM PRESENTES",
         "bid_levels": 20,
         "source": "https://horizon.stellar.org/order_book?selling_asset_type=credit_alphanum4&selling_asset_code=USDC&selling_asset_issuer=GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN&buying_asset_type=native&limit=20",
-        "checked_at": "2026-12-05T07:52:58.910777+00:00"
+        "checked_at": "2026-12-05T20:33:51.902025+00:00"
       },
       "payout_assessment": {
         "owner_spending_limit": "0",
@@ -25778,12 +25778,12 @@
       "balance_verified": true,
       "liquidity": "NATIVO",
       "detail": "Saldo total; reserva mínima e passivos não descontados.",
-      "checked_at": "2026-12-05T07:52:58.051733+00:00",
+      "checked_at": "2026-12-05T20:33:50.733418+00:00",
       "evidence": [
         {
           "url": "https://horizon.stellar.org/accounts/GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU",
-          "observed_at": "2026-12-05T07:52:58.050332+00:00",
-          "sha256": "249653a095d1bef92153239ed5e2e4aee95348089e8bbf97d255713ad248257e",
+          "observed_at": "2026-12-05T20:33:50.732012+00:00",
+          "sha256": "71c846afacc0cae0c22c6de60e6f1b99c71a23a61fa8cd18a514b76bbca18b77",
           "cached": false
         }
       ],
@@ -25810,6 +25810,96 @@
       "count": 100,
       "truncated": true,
       "history": [
+        {
+          "hash": "b1823b67432eab4c500fed4746f0357864664906a9c6f7b21934f748f215857b",
+          "created_at": "2026-12-05T18:51:03Z",
+          "successful": true
+        },
+        {
+          "hash": "e0ba3ed992c1209f260fe5e132654745b71452d1024e80eff6ee03f23122257a",
+          "created_at": "2026-12-05T18:49:07Z",
+          "successful": true
+        },
+        {
+          "hash": "34216f214814d1b06b497c7c9ec89df9d7a9dad3d340c22ef35a1cf00997397f",
+          "created_at": "2026-12-05T17:13:07Z",
+          "successful": true
+        },
+        {
+          "hash": "38e2ce536bad42852ad6df70f65cac230ed1a8e596d87955d5c91245b8f680a7",
+          "created_at": "2026-12-05T17:12:07Z",
+          "successful": true
+        },
+        {
+          "hash": "ee80696f706789b1c27a29abd07ce0d95fe8fe407f9a6aab763516896a3ea19d",
+          "created_at": "2026-12-05T14:57:04Z",
+          "successful": true
+        },
+        {
+          "hash": "afc0f579e25195b3a22904ebd2bc4a1b4c409d0629fb1524d34f4cc25b2ce717",
+          "created_at": "2026-12-05T14:55:24Z",
+          "successful": true
+        },
+        {
+          "hash": "196c28d0889a59c4bf22936d6fb72c12fdea5ce7cac1e62fd56e17287e73e4e8",
+          "created_at": "2026-12-05T13:02:02Z",
+          "successful": true
+        },
+        {
+          "hash": "25a936d49dbc04f0b4f30a6cd81e87f4609843aa43d3ab4d6728a080c86fb7b1",
+          "created_at": "2026-12-05T13:00:12Z",
+          "successful": true
+        },
+        {
+          "hash": "dc0f089fc4f6fc0d0413ebaff514e9c6de364686e07df869d4f370d03e6880d9",
+          "created_at": "2026-12-05T12:45:02Z",
+          "successful": true
+        },
+        {
+          "hash": "2f79f0fb4b73f297cd4084d4f3dc1da9fb4ee47bf6305640da5eafadf01cf5d2",
+          "created_at": "2026-12-05T12:43:22Z",
+          "successful": true
+        },
+        {
+          "hash": "d09f29bfe97a2ff6175b7ef04ce7f12ed4b43f86e39bda13e3c11e0f615e1301",
+          "created_at": "2026-12-05T11:56:06Z",
+          "successful": true
+        },
+        {
+          "hash": "28cd302ede7e5eb4b8286d08b10da8a84a5ddae2e0d2bada3dd4e73a4ccbfabd",
+          "created_at": "2026-12-05T11:54:21Z",
+          "successful": true
+        },
+        {
+          "hash": "3a0f15abf048be3c0024a5016896f249812e50b70fa714223bd58da93493b563",
+          "created_at": "2026-12-05T09:57:05Z",
+          "successful": true
+        },
+        {
+          "hash": "b3bdaac812364611e6fedf68b388aa0c0e249da540fffe73a5b867309f1996bb",
+          "created_at": "2026-12-05T09:55:50Z",
+          "successful": true
+        },
+        {
+          "hash": "0162067533f820282dabc032b33ced904fa59f683a4216dd2c6960cdbb76284c",
+          "created_at": "2026-12-05T09:19:05Z",
+          "successful": true
+        },
+        {
+          "hash": "bfaeb09caa56d94e1bf78831bfbdaccd0f50232355cb2fe0c9b818f2ca2ac2e9",
+          "created_at": "2026-12-05T09:17:00Z",
+          "successful": true
+        },
+        {
+          "hash": "20533ed6c11c5d5347bf21f9d0c3489ffaca7199c2b6756cf45731885a26f967",
+          "created_at": "2026-12-05T08:40:05Z",
+          "successful": true
+        },
+        {
+          "hash": "1b04d05050c0d8f3d707391e0c7458f331c0a96e89bdfe122dcd7f35ec27d696",
+          "created_at": "2026-12-05T08:38:40Z",
+          "successful": true
+        },
         {
           "hash": "7c5e0164b130049fdf2932ced983757dc680973fbb31bb0ca4f0b5e9e64e6a7c",
           "created_at": "2026-12-05T07:06:05Z",
@@ -26219,104 +26309,14 @@
           "hash": "9174d5f32023e8bade41fef45e77edbc17d20218a9171e8c46c5d829e26d1ee2",
           "created_at": "2026-12-01T23:49:27Z",
           "successful": true
-        },
-        {
-          "hash": "876787868e2b3c2801416b957b58d2602548a893683adc0d8c47d2a3e036e81a",
-          "created_at": "2026-12-01T22:31:06Z",
-          "successful": true
-        },
-        {
-          "hash": "2e2a94461910bcf0b921b7d2de1549acd27df5603b7daadd219ae30a88615167",
-          "created_at": "2026-12-01T22:30:41Z",
-          "successful": true
-        },
-        {
-          "hash": "ffd64f4d03d8bcf20b213101171644e5ac05dd6bf8b2ad116d5456f96cfc08d3",
-          "created_at": "2026-12-01T22:30:06Z",
-          "successful": true
-        },
-        {
-          "hash": "2bc532f4076185b0128b335792b70b7d298f214adb7b261db5aad383e8f36f2c",
-          "created_at": "2026-12-01T22:28:26Z",
-          "successful": true
-        },
-        {
-          "hash": "2057917b26912ecea744c997b81fc7adcdfbe4fb521f82c13c6e0b7d530bcbb8",
-          "created_at": "2026-12-01T22:27:16Z",
-          "successful": true
-        },
-        {
-          "hash": "37e57151e533dd5b904787d8921fb465e623791235e2e334e63bb1cce01836f9",
-          "created_at": "2026-12-01T22:23:06Z",
-          "successful": true
-        },
-        {
-          "hash": "1c50381d55154a046741a9808babcb353e73dc90138d3c391f891cd371d8c668",
-          "created_at": "2026-12-01T22:21:11Z",
-          "successful": true
-        },
-        {
-          "hash": "d657a0b3af5e175186e3b25f44ffbc6e2bfa8b1e6234eab56fb8ec0d1cdf57e0",
-          "created_at": "2026-12-01T22:18:06Z",
-          "successful": true
-        },
-        {
-          "hash": "793ed526a2717b007edbf45f25015af84dbec489185d963cde491f7902ccf689",
-          "created_at": "2026-12-01T22:17:36Z",
-          "successful": true
-        },
-        {
-          "hash": "0caf9a7e0192d15312ab6f6be9c3bff30559e5fa60315e47ece43db4183ed0cf",
-          "created_at": "2026-12-01T22:17:06Z",
-          "successful": true
-        },
-        {
-          "hash": "ff9efe228872f607b38b1e4e870b2f78dd957d7cce2d3e7100db16c285eec4db",
-          "created_at": "2026-12-01T22:15:01Z",
-          "successful": true
-        },
-        {
-          "hash": "9ddac1fc893fb775d0c3163962b7cef7a310b35813b94a41463f884e9e5f4a22",
-          "created_at": "2026-12-01T22:14:36Z",
-          "successful": true
-        },
-        {
-          "hash": "12860af6be709cd0714f0feed9b466878ef15255b5f974054fdd9512ee87b2a7",
-          "created_at": "2026-12-01T22:14:16Z",
-          "successful": true
-        },
-        {
-          "hash": "d6ba57462e149809da05228f08cd6597d766fc69598323b81ba364c883a34fee",
-          "created_at": "2026-12-01T21:52:06Z",
-          "successful": true
-        },
-        {
-          "hash": "7696ce77de6cdf463e93b2051366efbacebb2eac9eebf5971a3c061f5300e60e",
-          "created_at": "2026-12-01T21:50:56Z",
-          "successful": true
-        },
-        {
-          "hash": "30b9b12e183d339600a46d2b0d86a806d5190a7e9e5aa694ee8ea2540f84a2d2",
-          "created_at": "2026-12-01T20:58:01Z",
-          "successful": true
-        },
-        {
-          "hash": "ea04c29ca446546925a54fdda40b0dd66a827f11b22c0b7a80def34e2297239e",
-          "created_at": "2026-12-01T20:40:11Z",
-          "successful": true
-        },
-        {
-          "hash": "cbccbafa9b37c8f8df883ac8712c0a029242ade0206ce823bdfb7f590cff6ca0",
-          "created_at": "2026-12-01T20:38:41Z",
-          "successful": true
         }
       ],
-      "checked_at": "2026-12-05T07:52:58.325900+00:00",
+      "checked_at": "2026-12-05T20:33:51.349987+00:00",
       "evidence": [
         {
           "url": "https://horizon.stellar.org/accounts/GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU/transactions?order=desc&limit=100",
-          "observed_at": "2026-12-05T07:52:58.319579+00:00",
-          "sha256": "030917231b1ca299f99cfd3093df2f1a9ebcffc70f119ca337f0550c92a0b4d2",
+          "observed_at": "2026-12-05T20:33:51.345605+00:00",
+          "sha256": "7f9524684c36103da8a7122f21a4caaa7f44d0f29eb6521c1c206472892c99a1",
           "cached": false
         }
       ],
@@ -26346,13 +26346,13 @@
       "eligibility_verified": true,
       "deadline": null,
       "detail": "Direito técnico de reivindicação; origem e liquidez de ativos não nativos não verificadas. Nenhuma transação executada. Token de emissor terceiro. Livro XLM não prova resgate, legitimidade, profundidade suficiente ou execução; nenhuma cotação foi convertida em dinheiro recebido.",
-      "checked_at": "2026-12-05T07:52:58.550810+00:00",
+      "checked_at": "2026-12-05T20:33:51.578787+00:00",
       "evidence": [],
       "market_check": {
         "status": "OFERTAS XLM PRESENTES",
         "bid_levels": 12,
         "source": "https://horizon.stellar.org/order_book?selling_asset_type=credit_alphanum12&selling_asset_code=XLMWRAPPED&selling_asset_issuer=GAUCPLSPBJKOSN7WZK6SDD2BYPQMC3YSWMLX4XXY7S4JPQFLJXEINDUS&buying_asset_type=native&limit=20",
-        "checked_at": "2026-12-05T07:52:59.235067+00:00"
+        "checked_at": "2026-12-05T20:33:52.201934+00:00"
       },
       "liquidity": "OFERTAS XLM PRESENTES",
       "risk_flags": [
@@ -26384,13 +26384,13 @@
       "eligibility_verified": true,
       "deadline": null,
       "detail": "Direito técnico de reivindicação; origem e liquidez de ativos não nativos não verificadas. Nenhuma transação executada. Token de emissor terceiro. Livro XLM não prova resgate, legitimidade, profundidade suficiente ou execução; nenhuma cotação foi convertida em dinheiro recebido.",
-      "checked_at": "2026-12-05T07:52:58.550861+00:00",
+      "checked_at": "2026-12-05T20:33:51.578854+00:00",
       "evidence": [],
       "market_check": {
         "status": "OFERTAS XLM PRESENTES",
         "bid_levels": 12,
         "source": "https://horizon.stellar.org/order_book?selling_asset_type=credit_alphanum12&selling_asset_code=XLMWRAPPED&selling_asset_issuer=GAUCPLSPBJKOSN7WZK6SDD2BYPQMC3YSWMLX4XXY7S4JPQFLJXEINDUS&buying_asset_type=native&limit=20",
-        "checked_at": "2026-12-05T07:52:59.235067+00:00"
+        "checked_at": "2026-12-05T20:33:52.201934+00:00"
       },
       "liquidity": "OFERTAS XLM PRESENTES",
       "risk_flags": [
@@ -26422,13 +26422,13 @@
       "eligibility_verified": true,
       "deadline": null,
       "detail": "Direito técnico de reivindicação; origem e liquidez de ativos não nativos não verificadas. Nenhuma transação executada. Token de emissor terceiro. Livro XLM não prova resgate, legitimidade, profundidade suficiente ou execução; nenhuma cotação foi convertida em dinheiro recebido.",
-      "checked_at": "2026-12-05T07:52:58.550904+00:00",
+      "checked_at": "2026-12-05T20:33:51.578867+00:00",
       "evidence": [],
       "market_check": {
         "status": "SEM OFERTAS DE COMPRA XLM",
         "bid_levels": 0,
         "source": "https://horizon.stellar.org/order_book?selling_asset_type=credit_alphanum12&selling_asset_code=NSDQ100&selling_asset_issuer=GCBAHWR3BDRPRLFDDQRBC45JFPTQQDQXOIUN3QR74SUZH7IDMK3ETORO&buying_asset_type=native&limit=20",
-        "checked_at": "2026-12-05T07:52:59.622814+00:00"
+        "checked_at": "2026-12-05T20:33:52.562223+00:00"
       },
       "liquidity": "SEM OFERTAS DE COMPRA XLM",
       "payout_assessment": {
@@ -26457,13 +26457,13 @@
       "eligibility_verified": true,
       "deadline": null,
       "detail": "Direito técnico de reivindicação; origem e liquidez de ativos não nativos não verificadas. Nenhuma transação executada. Token de emissor terceiro. Livro XLM não prova resgate, legitimidade, profundidade suficiente ou execução; nenhuma cotação foi convertida em dinheiro recebido.",
-      "checked_at": "2026-12-05T07:52:58.550943+00:00",
+      "checked_at": "2026-12-05T20:33:51.578877+00:00",
       "evidence": [],
       "market_check": {
         "status": "SEM OFERTAS DE COMPRA XLM",
         "bid_levels": 0,
         "source": "https://horizon.stellar.org/order_book?selling_asset_type=credit_alphanum12&selling_asset_code=Kaspa&selling_asset_issuer=GA4YJUQWNEX26AC3HKSB3VKTBX2FZ3UB4ATITF27D4E2ADEGP5NXQZYY&buying_asset_type=native&limit=20",
-        "checked_at": "2026-12-05T07:52:59.951200+00:00"
+        "checked_at": "2026-12-05T20:33:52.972979+00:00"
       },
       "liquidity": "SEM OFERTAS DE COMPRA XLM",
       "risk_flags": [
@@ -26495,13 +26495,13 @@
       "eligibility_verified": true,
       "deadline": null,
       "detail": "Direito técnico de reivindicação; origem e liquidez de ativos não nativos não verificadas. Nenhuma transação executada. Token de emissor terceiro. Livro XLM não prova resgate, legitimidade, profundidade suficiente ou execução; nenhuma cotação foi convertida em dinheiro recebido.",
-      "checked_at": "2026-12-05T07:52:58.550983+00:00",
+      "checked_at": "2026-12-05T20:33:51.578886+00:00",
       "evidence": [],
       "market_check": {
         "status": "OFERTAS XLM PRESENTES",
         "bid_levels": 20,
         "source": "https://horizon.stellar.org/order_book?selling_asset_type=credit_alphanum4&selling_asset_code=BTC&selling_asset_issuer=GBVOL67TMUQBGL4TZYNMY3ZQ5WGQYFPFD5VJRWXR72VA33VFNL225PL5&buying_asset_type=native&limit=20",
-        "checked_at": "2026-12-05T07:53:00.370259+00:00"
+        "checked_at": "2026-12-05T20:33:53.286572+00:00"
       },
       "liquidity": "OFERTAS XLM PRESENTES",
       "risk_flags": [
@@ -26533,13 +26533,13 @@
       "eligibility_verified": true,
       "deadline": null,
       "detail": "Direito técnico de reivindicação; origem e liquidez de ativos não nativos não verificadas. Nenhuma transação executada. Token de emissor terceiro. Livro XLM não prova resgate, legitimidade, profundidade suficiente ou execução; nenhuma cotação foi convertida em dinheiro recebido.",
-      "checked_at": "2026-12-05T07:52:58.551019+00:00",
+      "checked_at": "2026-12-05T20:33:51.578899+00:00",
       "evidence": [],
       "market_check": {
         "status": "OFERTAS XLM PRESENTES",
         "bid_levels": 20,
         "source": "https://horizon.stellar.org/order_book?selling_asset_type=credit_alphanum12&selling_asset_code=TRUMPSOL&selling_asset_issuer=GDUD2RZDT2ZU45EAAA2WLBYNNU7RB2E3BKMWHEWYWWIRJTIRZPH67EHU&buying_asset_type=native&limit=20",
-        "checked_at": "2026-12-05T07:53:00.631581+00:00"
+        "checked_at": "2026-12-05T20:33:53.636234+00:00"
       },
       "liquidity": "OFERTAS XLM PRESENTES",
       "risk_flags": [
@@ -26571,13 +26571,13 @@
       "eligibility_verified": true,
       "deadline": null,
       "detail": "Direito técnico de reivindicação; origem e liquidez de ativos não nativos não verificadas. Nenhuma transação executada. Token de emissor terceiro. Livro XLM não prova resgate, legitimidade, profundidade suficiente ou execução; nenhuma cotação foi convertida em dinheiro recebido.",
-      "checked_at": "2026-12-05T07:52:58.551054+00:00",
+      "checked_at": "2026-12-05T20:33:51.578911+00:00",
       "evidence": [],
       "market_check": {
         "status": "OFERTAS XLM PRESENTES",
         "bid_levels": 20,
         "source": "https://horizon.stellar.org/order_book?selling_asset_type=credit_alphanum4&selling_asset_code=XRP&selling_asset_issuer=GBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5&buying_asset_type=native&limit=20",
-        "checked_at": "2026-12-05T07:53:01.047598+00:00"
+        "checked_at": "2026-12-05T20:33:53.967119+00:00"
       },
       "liquidity": "OFERTAS XLM PRESENTES",
       "risk_flags": [
@@ -26609,13 +26609,13 @@
       "eligibility_verified": true,
       "deadline": null,
       "detail": "Direito técnico de reivindicação; origem e liquidez de ativos não nativos não verificadas. Nenhuma transação executada. Token de emissor terceiro. Livro XLM não prova resgate, legitimidade, profundidade suficiente ou execução; nenhuma cotação foi convertida em dinheiro recebido.",
-      "checked_at": "2026-12-05T07:52:58.551090+00:00",
+      "checked_at": "2026-12-05T20:33:51.578923+00:00",
       "evidence": [],
       "market_check": {
         "status": "OFERTAS XLM PRESENTES",
         "bid_levels": 20,
         "source": "https://horizon.stellar.org/order_book?selling_asset_type=credit_alphanum4&selling_asset_code=XRP&selling_asset_issuer=GBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5&buying_asset_type=native&limit=20",
-        "checked_at": "2026-12-05T07:53:01.047598+00:00"
+        "checked_at": "2026-12-05T20:33:53.967119+00:00"
       },
       "liquidity": "OFERTAS XLM PRESENTES",
       "risk_flags": [
@@ -26647,13 +26647,13 @@
       "eligibility_verified": true,
       "deadline": null,
       "detail": "Direito técnico de reivindicação; origem e liquidez de ativos não nativos não verificadas. Nenhuma transação executada. Token de emissor terceiro. Livro XLM não prova resgate, legitimidade, profundidade suficiente ou execução; nenhuma cotação foi convertida em dinheiro recebido.",
-      "checked_at": "2026-12-05T07:52:58.551125+00:00",
+      "checked_at": "2026-12-05T20:33:51.578934+00:00",
       "evidence": [],
       "market_check": {
         "status": "OFERTAS XLM PRESENTES",
         "bid_levels": 20,
         "source": "https://horizon.stellar.org/order_book?selling_asset_type=credit_alphanum4&selling_asset_code=XRP&selling_asset_issuer=GBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5&buying_asset_type=native&limit=20",
-        "checked_at": "2026-12-05T07:53:01.047598+00:00"
+        "checked_at": "2026-12-05T20:33:53.967119+00:00"
       },
       "liquidity": "OFERTAS XLM PRESENTES",
       "risk_flags": [
@@ -26685,13 +26685,13 @@
       "eligibility_verified": true,
       "deadline": null,
       "detail": "Direito técnico de reivindicação; origem e liquidez de ativos não nativos não verificadas. Nenhuma transação executada. Token de emissor terceiro. Livro XLM não prova resgate, legitimidade, profundidade suficiente ou execução; nenhuma cotação foi convertida em dinheiro recebido.",
-      "checked_at": "2026-12-05T07:52:58.551161+00:00",
+      "checked_at": "2026-12-05T20:33:51.578946+00:00",
       "evidence": [],
       "market_check": {
         "status": "OFERTAS XLM PRESENTES",
         "bid_levels": 20,
         "source": "https://horizon.stellar.org/order_book?selling_asset_type=credit_alphanum4&selling_asset_code=XRP&selling_asset_issuer=GBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5&buying_asset_type=native&limit=20",
-        "checked_at": "2026-12-05T07:53:01.047598+00:00"
+        "checked_at": "2026-12-05T20:33:53.967119+00:00"
       },
       "liquidity": "OFERTAS XLM PRESENTES",
       "risk_flags": [
@@ -26719,11 +26719,11 @@
       "source": "https://horizon.stellar.org/claimable_balances?claimant=GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU&limit=200",
       "count": 10,
       "truncated": false,
-      "checked_at": "2026-12-05T07:52:58.551196+00:00",
+      "checked_at": "2026-12-05T20:33:51.578960+00:00",
       "evidence": [
         {
           "url": "https://horizon.stellar.org/claimable_balances?claimant=GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU&limit=200",
-          "observed_at": "2026-12-05T07:52:58.549166+00:00",
+          "observed_at": "2026-12-05T20:33:51.576930+00:00",
           "sha256": "11cedadeb5292a389b555642a4b52b72c23200638ec5fb4cd5be1f764a7aa196",
           "cached": false
         }
@@ -26751,12 +26751,12 @@
       "deadline": null,
       "activity_end": "2026-12-18T00:00:00+00:00",
       "detail": "Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.",
-      "checked_at": "2026-12-05T07:53:01.554362+00:00",
+      "checked_at": "2026-12-05T20:33:54.378692+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/opportunities?items=20&page=0",
-          "observed_at": "2026-12-05T07:53:01.549746+00:00",
-          "sha256": "c1228eb595d6cc462347987b6f79475ecab119fb0087723e62017da2661602d6",
+          "observed_at": "2026-12-05T20:33:54.375219+00:00",
+          "sha256": "8773b79de71eb1ea08f7232e7c1cc41caf8ce47a1793188381b587b51615bcbc",
           "cached": false
         }
       ],
@@ -26783,12 +26783,12 @@
       "deadline": null,
       "activity_end": "2026-12-18T00:00:00+00:00",
       "detail": "Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.",
-      "checked_at": "2026-12-05T07:53:01.554427+00:00",
+      "checked_at": "2026-12-05T20:33:54.378761+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/opportunities?items=20&page=0",
-          "observed_at": "2026-12-05T07:53:01.549746+00:00",
-          "sha256": "c1228eb595d6cc462347987b6f79475ecab119fb0087723e62017da2661602d6",
+          "observed_at": "2026-12-05T20:33:54.375219+00:00",
+          "sha256": "8773b79de71eb1ea08f7232e7c1cc41caf8ce47a1793188381b587b51615bcbc",
           "cached": false
         }
       ],
@@ -26815,12 +26815,12 @@
       "deadline": null,
       "activity_end": "2026-12-11T00:00:00+00:00",
       "detail": "Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.",
-      "checked_at": "2026-12-05T07:53:01.554477+00:00",
+      "checked_at": "2026-12-05T20:33:54.378775+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/opportunities?items=20&page=0",
-          "observed_at": "2026-12-05T07:53:01.549746+00:00",
-          "sha256": "c1228eb595d6cc462347987b6f79475ecab119fb0087723e62017da2661602d6",
+          "observed_at": "2026-12-05T20:33:54.375219+00:00",
+          "sha256": "8773b79de71eb1ea08f7232e7c1cc41caf8ce47a1793188381b587b51615bcbc",
           "cached": false
         }
       ],
@@ -26847,12 +26847,12 @@
       "deadline": null,
       "activity_end": "2026-12-10T19:00:00+00:00",
       "detail": "Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.",
-      "checked_at": "2026-12-05T07:53:01.554527+00:00",
+      "checked_at": "2026-12-05T20:33:54.378791+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/opportunities?items=20&page=0",
-          "observed_at": "2026-12-05T07:53:01.549746+00:00",
-          "sha256": "c1228eb595d6cc462347987b6f79475ecab119fb0087723e62017da2661602d6",
+          "observed_at": "2026-12-05T20:33:54.375219+00:00",
+          "sha256": "8773b79de71eb1ea08f7232e7c1cc41caf8ce47a1793188381b587b51615bcbc",
           "cached": false
         }
       ],
@@ -26879,12 +26879,12 @@
       "deadline": null,
       "activity_end": "2026-12-10T19:00:00+00:00",
       "detail": "Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.",
-      "checked_at": "2026-12-05T07:53:01.554569+00:00",
+      "checked_at": "2026-12-05T20:33:54.378807+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/opportunities?items=20&page=0",
-          "observed_at": "2026-12-05T07:53:01.549746+00:00",
-          "sha256": "c1228eb595d6cc462347987b6f79475ecab119fb0087723e62017da2661602d6",
+          "observed_at": "2026-12-05T20:33:54.375219+00:00",
+          "sha256": "8773b79de71eb1ea08f7232e7c1cc41caf8ce47a1793188381b587b51615bcbc",
           "cached": false
         }
       ],
@@ -26911,12 +26911,12 @@
       "deadline": null,
       "activity_end": "2027-07-24T19:57:59+00:00",
       "detail": "Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.",
-      "checked_at": "2026-12-05T07:53:01.554613+00:00",
+      "checked_at": "2026-12-05T20:33:54.378821+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/opportunities?items=20&page=0",
-          "observed_at": "2026-12-05T07:53:01.549746+00:00",
-          "sha256": "c1228eb595d6cc462347987b6f79475ecab119fb0087723e62017da2661602d6",
+          "observed_at": "2026-12-05T20:33:54.375219+00:00",
+          "sha256": "8773b79de71eb1ea08f7232e7c1cc41caf8ce47a1793188381b587b51615bcbc",
           "cached": false
         }
       ],
@@ -26943,12 +26943,12 @@
       "deadline": null,
       "activity_end": "2026-12-10T19:00:00+00:00",
       "detail": "Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.",
-      "checked_at": "2026-12-05T07:53:01.554659+00:00",
+      "checked_at": "2026-12-05T20:33:54.378835+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/opportunities?items=20&page=0",
-          "observed_at": "2026-12-05T07:53:01.549746+00:00",
-          "sha256": "c1228eb595d6cc462347987b6f79475ecab119fb0087723e62017da2661602d6",
+          "observed_at": "2026-12-05T20:33:54.375219+00:00",
+          "sha256": "8773b79de71eb1ea08f7232e7c1cc41caf8ce47a1793188381b587b51615bcbc",
           "cached": false
         }
       ],
@@ -26975,12 +26975,12 @@
       "deadline": null,
       "activity_end": "2027-07-24T19:57:59+00:00",
       "detail": "Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.",
-      "checked_at": "2026-12-05T07:53:01.554697+00:00",
+      "checked_at": "2026-12-05T20:33:54.378848+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/opportunities?items=20&page=0",
-          "observed_at": "2026-12-05T07:53:01.549746+00:00",
-          "sha256": "c1228eb595d6cc462347987b6f79475ecab119fb0087723e62017da2661602d6",
+          "observed_at": "2026-12-05T20:33:54.375219+00:00",
+          "sha256": "8773b79de71eb1ea08f7232e7c1cc41caf8ce47a1793188381b587b51615bcbc",
           "cached": false
         }
       ],
@@ -27007,12 +27007,12 @@
       "deadline": null,
       "activity_end": "2027-01-08T16:00:00+00:00",
       "detail": "Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.",
-      "checked_at": "2026-12-05T07:53:01.554732+00:00",
+      "checked_at": "2026-12-05T20:33:54.378861+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/opportunities?items=20&page=0",
-          "observed_at": "2026-12-05T07:53:01.549746+00:00",
-          "sha256": "c1228eb595d6cc462347987b6f79475ecab119fb0087723e62017da2661602d6",
+          "observed_at": "2026-12-05T20:33:54.375219+00:00",
+          "sha256": "8773b79de71eb1ea08f7232e7c1cc41caf8ce47a1793188381b587b51615bcbc",
           "cached": false
         }
       ],
@@ -27039,12 +27039,12 @@
       "deadline": null,
       "activity_end": "2026-12-10T19:00:00+00:00",
       "detail": "Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.",
-      "checked_at": "2026-12-05T07:53:01.554762+00:00",
+      "checked_at": "2026-12-05T20:33:54.378874+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/opportunities?items=20&page=0",
-          "observed_at": "2026-12-05T07:53:01.549746+00:00",
-          "sha256": "c1228eb595d6cc462347987b6f79475ecab119fb0087723e62017da2661602d6",
+          "observed_at": "2026-12-05T20:33:54.375219+00:00",
+          "sha256": "8773b79de71eb1ea08f7232e7c1cc41caf8ce47a1793188381b587b51615bcbc",
           "cached": false
         }
       ],
@@ -27057,10 +27057,10 @@
       }
     },
     {
-      "id": "campaign:merkl:16103329905303288034",
+      "id": "campaign:merkl:1608829920341702441",
       "category": "campanha",
       "network": "ethereum",
-      "title": "Supply to Sentora PRIME Main V2 vault on Morpho on Ethereum",
+      "title": "Supply RLUSD to the Aave V4 RLUSD Yield Spoke",
       "status": "POTENCIAL",
       "amount": null,
       "asset": null,
@@ -27071,12 +27071,12 @@
       "deadline": null,
       "activity_end": "2026-12-10T19:00:00+00:00",
       "detail": "Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.",
-      "checked_at": "2026-12-05T07:53:01.554793+00:00",
+      "checked_at": "2026-12-05T20:33:54.378892+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/opportunities?items=20&page=0",
-          "observed_at": "2026-12-05T07:53:01.549746+00:00",
-          "sha256": "c1228eb595d6cc462347987b6f79475ecab119fb0087723e62017da2661602d6",
+          "observed_at": "2026-12-05T20:33:54.375219+00:00",
+          "sha256": "8773b79de71eb1ea08f7232e7c1cc41caf8ce47a1793188381b587b51615bcbc",
           "cached": false
         }
       ],
@@ -27101,12 +27101,12 @@
       "source": "https://api.merkl.xyz/v4/opportunities?items=20&page=0",
       "count": 20,
       "truncated": true,
-      "checked_at": "2026-12-05T07:53:01.554817+00:00",
+      "checked_at": "2026-12-05T20:33:54.378908+00:00",
       "evidence": [
         {
           "url": "https://api.merkl.xyz/v4/opportunities?items=20&page=0",
-          "observed_at": "2026-12-05T07:53:01.549746+00:00",
-          "sha256": "c1228eb595d6cc462347987b6f79475ecab119fb0087723e62017da2661602d6",
+          "observed_at": "2026-12-05T20:33:54.375219+00:00",
+          "sha256": "8773b79de71eb1ea08f7232e7c1cc41caf8ce47a1793188381b587b51615bcbc",
           "cached": false
         }
       ],
@@ -27133,11 +27133,11 @@
       "official_url": "https://github.com/bgd-labs/rescue-mission-phase-1",
       "deadline": null,
       "detail": "Endereço ausente da lista oficial desta distribuição.",
-      "checked_at": "2026-12-05T07:53:01.799962+00:00",
+      "checked_at": "2026-12-05T20:33:54.988644+00:00",
       "evidence": [
         {
           "url": "https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/aaveRescueMerkleTree.json",
-          "observed_at": "2026-12-05T07:53:01.796897+00:00",
+          "observed_at": "2026-12-05T20:33:54.986164+00:00",
           "sha256": "5bb62792ef8f2c1fa4830791801646606486113eb424fa8ea08ba85d93aa3e45",
           "cached": false
         }
@@ -27165,11 +27165,11 @@
       "official_url": "https://github.com/bgd-labs/rescue-mission-phase-1",
       "deadline": null,
       "detail": "Endereço ausente da lista oficial desta distribuição.",
-      "checked_at": "2026-12-05T07:53:02.100402+00:00",
+      "checked_at": "2026-12-05T20:33:55.145814+00:00",
       "evidence": [
         {
           "url": "https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/stkAaveRescueMerkleTree.json",
-          "observed_at": "2026-12-05T07:53:02.098635+00:00",
+          "observed_at": "2026-12-05T20:33:55.144538+00:00",
           "sha256": "c75b4ea783967cd20248a384049742751e53941d70c235b369539fe19c72df8e",
           "cached": false
         }
@@ -27197,11 +27197,11 @@
       "official_url": "https://github.com/bgd-labs/rescue-mission-phase-1",
       "deadline": null,
       "detail": "Endereço ausente da lista oficial desta distribuição.",
-      "checked_at": "2026-12-05T07:53:02.460268+00:00",
+      "checked_at": "2026-12-05T20:33:55.476347+00:00",
       "evidence": [
         {
           "url": "https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json",
-          "observed_at": "2026-12-05T07:53:02.458883+00:00",
+          "observed_at": "2026-12-05T20:33:55.475146+00:00",
           "sha256": "519d85aa15c57dd2aeaffb48ec25dc69d732e3ea3830288b899ac32b1630302e",
           "cached": false
         }
@@ -27229,11 +27229,11 @@
       "official_url": "https://github.com/bgd-labs/rescue-mission-phase-1",
       "deadline": null,
       "detail": "Endereço ausente da lista oficial desta distribuição.",
-      "checked_at": "2026-12-05T07:53:02.807958+00:00",
+      "checked_at": "2026-12-05T20:33:55.858985+00:00",
       "evidence": [
         {
           "url": "https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json",
-          "observed_at": "2026-12-05T07:53:02.806605+00:00",
+          "observed_at": "2026-12-05T20:33:55.857649+00:00",
           "sha256": "997735e66a53dee2e06ec602dfcee9953fc91408332b69ec0b69d63c6df4680e",
           "cached": false
         }
@@ -27260,12 +27260,12 @@
       "count": 12,
       "truncated": true,
       "detail": "Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.",
-      "checked_at": "2026-12-05T07:53:19.686833+00:00",
+      "checked_at": "2026-12-05T20:34:22.548553+00:00",
       "evidence": [
         {
           "url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12",
-          "observed_at": "2026-12-05T07:53:03.645824+00:00",
-          "sha256": "72b6c38aadaf2cd2bb26e504f2245ef6765703be0f97bb645817b34b1d6b68c9",
+          "observed_at": "2026-12-05T20:33:57.108800+00:00",
+          "sha256": "80fb46751d8e3e30e1dec675d6bb0db341685262113c08d6ce7a840f23bea905",
           "cached": false
         }
       ],
@@ -27307,13 +27307,14 @@
           "very low repository activity",
           "no discussion"
         ],
-        "quality": 10,
+        "quality": 30,
         "quality_reasons": [
+          "clear requirements/acceptance",
           "detailed issue description"
         ],
         "history": 0,
         "maintainer": 0,
-        "opportunity": 8.46,
+        "opportunity": 28.46,
         "verdict": "REVIEW",
         "competition": "UNKNOWN",
         "competition_reasons": [],
@@ -27335,7 +27336,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:20.465883+00:00",
+      "checked_at": "2026-12-05T20:34:23.258497+00:00",
       "evidence": []
     },
     {
@@ -27392,7 +27393,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:21.163906+00:00",
+      "checked_at": "2026-12-05T20:34:23.949777+00:00",
       "evidence": []
     },
     {
@@ -27430,7 +27431,7 @@
         ],
         "history": 0,
         "maintainer": 0,
-        "opportunity": 21.81,
+        "opportunity": 21.86,
         "verdict": "REVIEW",
         "competition": "UNKNOWN",
         "competition_reasons": [],
@@ -27452,7 +27453,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:21.830774+00:00",
+      "checked_at": "2026-12-05T20:34:24.687798+00:00",
       "evidence": []
     },
     {
@@ -27491,7 +27492,7 @@
         ],
         "history": 0,
         "maintainer": 0,
-        "opportunity": 52.36,
+        "opportunity": 52.41,
         "verdict": "REVIEW",
         "competition": "UNKNOWN",
         "competition_reasons": [],
@@ -27513,7 +27514,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:22.203599+00:00",
+      "checked_at": "2026-12-05T20:34:25.035189+00:00",
       "evidence": []
     },
     {
@@ -27549,7 +27550,7 @@
         ],
         "history": 0,
         "maintainer": 5,
-        "opportunity": 101.95,
+        "opportunity": 101.96000000000001,
         "verdict": "REVIEW",
         "competition": "UNKNOWN",
         "competition_reasons": [],
@@ -27571,7 +27572,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:22.901245+00:00",
+      "checked_at": "2026-12-05T20:34:25.761309+00:00",
       "evidence": []
     },
     {
@@ -27631,7 +27632,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:23.288157+00:00",
+      "checked_at": "2026-12-05T20:34:26.184943+00:00",
       "evidence": []
     },
     {
@@ -27689,7 +27690,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:23.952446+00:00",
+      "checked_at": "2026-12-05T20:34:26.861587+00:00",
       "evidence": []
     },
     {
@@ -27748,7 +27749,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:24.637381+00:00",
+      "checked_at": "2026-12-05T20:34:27.567714+00:00",
       "evidence": []
     },
     {
@@ -27807,7 +27808,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:24.989956+00:00",
+      "checked_at": "2026-12-05T20:34:27.881409+00:00",
       "evidence": []
     },
     {
@@ -27864,7 +27865,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:25.370302+00:00",
+      "checked_at": "2026-12-05T20:34:28.270038+00:00",
       "evidence": []
     },
     {
@@ -27925,7 +27926,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:26.019390+00:00",
+      "checked_at": "2026-12-05T20:34:28.926245+00:00",
       "evidence": []
     },
     {
@@ -27984,7 +27985,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:26.747838+00:00",
+      "checked_at": "2026-12-05T20:34:29.671031+00:00",
       "evidence": []
     },
     {
@@ -28043,7 +28044,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:27.434090+00:00",
+      "checked_at": "2026-12-05T20:34:30.341153+00:00",
       "evidence": []
     },
     {
@@ -28080,7 +28081,7 @@
         ],
         "history": 0,
         "maintainer": 5,
-        "opportunity": 77.26,
+        "opportunity": 77.31,
         "verdict": "REVIEW",
         "competition": "UNKNOWN",
         "competition_reasons": [],
@@ -28102,7 +28103,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:27.790376+00:00",
+      "checked_at": "2026-12-05T20:34:30.738333+00:00",
       "evidence": []
     },
     {
@@ -28139,7 +28140,7 @@
         ],
         "history": 0,
         "maintainer": 0,
-        "opportunity": 72.16,
+        "opportunity": 72.21000000000001,
         "verdict": "REVIEW",
         "competition": "UNKNOWN",
         "competition_reasons": [],
@@ -28161,7 +28162,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:28.147800+00:00",
+      "checked_at": "2026-12-05T20:34:31.033430+00:00",
       "evidence": []
     },
     {
@@ -28220,7 +28221,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:28.871746+00:00",
+      "checked_at": "2026-12-05T20:34:31.786564+00:00",
       "evidence": []
     },
     {
@@ -28278,7 +28279,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:29.241639+00:00",
+      "checked_at": "2026-12-05T20:34:32.194658+00:00",
       "evidence": []
     },
     {
@@ -28329,7 +28330,7 @@
         }
       },
       "competition": "UNKNOWN",
-      "checked_at": "2026-12-05T07:53:29.908045+00:00",
+      "checked_at": "2026-12-05T20:34:32.933787+00:00",
       "evidence": []
     },
     {
@@ -28387,7 +28388,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:30.260115+00:00",
+      "checked_at": "2026-12-05T20:34:33.342344+00:00",
       "evidence": []
     },
     {
@@ -28446,7 +28447,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:30.966152+00:00",
+      "checked_at": "2026-12-05T20:34:34.034242+00:00",
       "evidence": []
     },
     {
@@ -28481,7 +28482,7 @@
         ],
         "history": 0,
         "maintainer": 5,
-        "opportunity": 31.120000000000005,
+        "opportunity": 31.18,
         "verdict": "REVIEW",
         "competition": "UNKNOWN",
         "competition_reasons": [],
@@ -28503,7 +28504,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:31.657603+00:00",
+      "checked_at": "2026-12-05T20:34:34.710256+00:00",
       "evidence": []
     },
     {
@@ -28539,7 +28540,7 @@
         ],
         "history": 0,
         "maintainer": 5,
-        "opportunity": 101.95,
+        "opportunity": 101.96000000000001,
         "verdict": "REVIEW",
         "competition": "UNKNOWN",
         "competition_reasons": [],
@@ -28561,7 +28562,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:32.003040+00:00",
+      "checked_at": "2026-12-05T20:34:35.131472+00:00",
       "evidence": []
     },
     {
@@ -28620,7 +28621,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:32.699733+00:00",
+      "checked_at": "2026-12-05T20:34:35.881954+00:00",
       "evidence": []
     },
     {
@@ -28677,7 +28678,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:33.008426+00:00",
+      "checked_at": "2026-12-05T20:34:36.220078+00:00",
       "evidence": []
     },
     {
@@ -28734,7 +28735,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:33.754343+00:00",
+      "checked_at": "2026-12-05T20:34:36.961948+00:00",
       "evidence": []
     },
     {
@@ -28769,7 +28770,7 @@
         ],
         "history": 0,
         "maintainer": 5,
-        "opportunity": 37.260000000000005,
+        "opportunity": 37.269999999999996,
         "verdict": "REVIEW",
         "competition": "UNKNOWN",
         "competition_reasons": [],
@@ -28791,7 +28792,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:34.411586+00:00",
+      "checked_at": "2026-12-05T20:34:37.646689+00:00",
       "evidence": []
     },
     {
@@ -28826,7 +28827,7 @@
         ],
         "history": 0,
         "maintainer": 5,
-        "opportunity": 35.510000000000005,
+        "opportunity": 35.519999999999996,
         "verdict": "REVIEW",
         "competition": "UNKNOWN",
         "competition_reasons": [],
@@ -28848,7 +28849,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:34.793188+00:00",
+      "checked_at": "2026-12-05T20:34:37.992418+00:00",
       "evidence": []
     },
     {
@@ -28907,7 +28908,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:35.518379+00:00",
+      "checked_at": "2026-12-05T20:34:38.728573+00:00",
       "evidence": []
     },
     {
@@ -28968,7 +28969,7 @@
         "blocker": "Exige trabalho aceito e pagamento do patrocinador; não há crédito liberado.",
         "income_received": null
       },
-      "checked_at": "2026-12-05T07:53:35.901124+00:00",
+      "checked_at": "2026-12-05T20:34:39.112346+00:00",
       "evidence": []
     },
     {
@@ -28983,7 +28984,7 @@
       "received": null,
       "detail": "Falta SUPERTEAM_API_KEY nos Actions Secrets; cadastro e vínculo humano não realizados.",
       "source": "https://superteam.fun/api/agents/listings/live?take=20",
-      "checked_at": "2026-12-05T07:53:35.901259+00:00",
+      "checked_at": "2026-12-05T20:34:39.112512+00:00",
       "evidence": [],
       "payout_assessment": {
         "owner_spending_limit": "0",
@@ -28998,8 +28999,13 @@
   "received_total": null,
   "spending_limit": "0",
   "automatic_financial_execution": false,
-  "changes": 13,
+  "changes": 17,
   "history": [
+    {
+      "at": "2026-12-05T20:34:39.112617+00:00",
+      "items": 90,
+      "errors": 8
+    },
     {
       "at": "2026-12-05T07:53:35.901423+00:00",
       "items": 90,
@@ -29149,11 +29155,6 @@
       "at": "2026-11-18T20:36:35.268545+00:00",
       "items": 93,
       "errors": 10
-    },
-    {
-      "at": "2026-11-18T07:35:15.239857+00:00",
-      "items": 91,
-      "errors": 9
     }
   ]
 }
