@@ -12,10 +12,10 @@ Filters: bounty US$0–US$100000, opportunity >= 0
 |:---|---:|
 | GitHub search results received | 100 |
 | Duplicate results removed | 1 |
-| Candidates rejected during source verification | 51 |
-| Canonicalized candidates analyzed | 48 |
+| Candidates rejected during source verification | 50 |
+| Canonicalized candidates analyzed | 49 |
 | Repository metadata lookup failures | 0 |
-| Candidates without detected monetary amount | 20 |
+| Candidates without detected monetary amount | 21 |
 | Candidates outside bounty range | 0 |
 | Candidates below minimum score | 0 |
 | Candidates ranked before report cap | 28 |
@@ -45,13 +45,13 @@ GO is a screening result only; confirm the original issue, competition, eligibil
 |---:|---:|---:|---:|---:|---:|:---:|---:|:---|
 | 1 | US$10000.00 | 98.9 | 0 | 10 | 15 | HIGH | 15 | **REVIEW** |
 - **US$10000.00** · Opportunity 98.9 · Risk 0 · **REVIEW** · medium — [Trauma-Station/Trauma-Station#5225: [BOUNTY] huge important bounty bounty bounty](https://github.com/Trauma-Station/Trauma-Station/issues/5225)
-  - Reward: monetary value detected in original issue | Repository: 58 stars, 362 forks | Quality: detailed issue description | Risk: no major risk signal | Competition: HIGH (1 comment(s) contain a solution/payout signal)
+  - Reward: monetary value detected in original issue | Repository: 58 stars, 364 forks | Quality: detailed issue description | Risk: no major risk signal | Competition: HIGH (1 comment(s) contain a solution/payout signal)
   - Terms checklist (text signals only): payment/selection terms not detected; eligibility not detected; deadline not detected; payment actually confirmed: NO
   - Competition evidence: [solution/payout comment signal](https://github.com/Trauma-Station/Trauma-Station/issues/5225#issuecomment-6558697538)
 | 2 | US$2000.00 | 85.3 | 0 | 20 | 15 | HIGH | 15 | **REVIEW** |
 - **US$2000.00** · Opportunity 85.3 · Risk 0 · **REVIEW** · high — [tenstorrent/tt-metal#65437: [Bounty $2,000] Restore OpenVLA execution and action correctness](https://github.com/tenstorrent/tt-metal/issues/65437)
   - Discovery mirror: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4313
-  - Reward: monetary value detected in original issue | Repository: 163 stars, 880 forks | Quality: useful issue label, detailed issue description | Risk: no major risk signal | Competition: HIGH (4 linked open pull request(s); 1 contributor(s) already assigned)
+  - Reward: monetary value detected in original issue | Repository: 164 stars, 880 forks | Quality: useful issue label, detailed issue description | Risk: no major risk signal | Competition: HIGH (4 linked open pull request(s); 1 contributor(s) already assigned)
   - Terms checklist (text signals only): payment/selection terms mentioned; eligibility not detected; deadline not detected; payment actually confirmed: NO
   - Competition evidence: [linked open pull request](https://github.com/tenstorrent/tt-metal/pull/65478); [linked open pull request](https://github.com/tenstorrent/tt-metal/pull/65566); [linked open pull request](https://github.com/tenstorrent/tt-metal/pull/65601); [linked open pull request](https://github.com/tenstorrent/tt-metal/pull/65605)
 | 3 | US$900.00 | 78.1 | 10 | 40 | 7 | HIGH | 15 | **REVIEW** |
@@ -69,12 +69,12 @@ GO is a screening result only; confirm the original issue, competition, eligibil
 | 5 | US$750.00 | 73.4 | 0 | 20 | 15 | HIGH | 15 | **REVIEW** |
 - **US$750.00** · Opportunity 73.4 · Risk 0 · **REVIEW** · high — [tenstorrent/tt-metal#64575: [Bounty $750] Fix sharded softmax on offset core grids](https://github.com/tenstorrent/tt-metal/issues/64575)
   - Discovery mirror: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4225
-  - Reward: monetary value detected in original issue | Repository: 163 stars, 880 forks | Quality: useful issue label, detailed issue description | Risk: no major risk signal | Competition: HIGH (active discussion; inspect comments before starting; 1 contributor(s) already assigned)
+  - Reward: monetary value detected in original issue | Repository: 164 stars, 880 forks | Quality: useful issue label, detailed issue description | Risk: no major risk signal | Competition: HIGH (active discussion; inspect comments before starting; 1 contributor(s) already assigned)
   - Terms checklist (text signals only): payment/selection terms mentioned; eligibility not detected; deadline not detected; payment actually confirmed: NO
 | 6 | US$750.00 | 73.3 | 0 | 20 | 15 | HIGH | 15 | **REVIEW** |
 - **US$750.00** · Opportunity 73.3 · Risk 0 · **REVIEW** · high — [tenstorrent/tt-metal#64647: [Bounty $750] Fix remaining sharded scale_mask_softmax mask handling issues](https://github.com/tenstorrent/tt-metal/issues/64647)
   - Discovery mirror: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4243
-  - Reward: monetary value detected in original issue | Repository: 163 stars, 880 forks | Quality: useful issue label, detailed issue description | Risk: no major risk signal | Competition: HIGH (1 linked open pull request(s); 1 contributor(s) already assigned)
+  - Reward: monetary value detected in original issue | Repository: 164 stars, 880 forks | Quality: useful issue label, detailed issue description | Risk: no major risk signal | Competition: HIGH (1 linked open pull request(s); 1 contributor(s) already assigned)
   - Terms checklist (text signals only): payment/selection terms mentioned; eligibility not detected; deadline not detected; payment actually confirmed: NO
   - Competition evidence: [linked open pull request](https://github.com/tenstorrent/tt-metal/pull/64653)
 | 7 | US$1450.00 | 68.4 | 10 | 20 | 5 | LOW | 10 | **GO** |
@@ -117,35 +117,35 @@ GO is a screening result only; confirm the original issue, competition, eligibil
   - Reward: monetary value detected in original issue | Repository: 0 stars, 26 forks | Quality: useful issue label, detailed issue description | Risk: very low repository activity | Competition: HIGH (4 linked open pull request(s))
   - Terms checklist (text signals only): payment/selection terms not detected; eligibility not detected; deadline not detected; payment actually confirmed: NO
   - Competition evidence: [linked open pull request](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/36); [linked open pull request](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/38); [linked open pull request](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/67); [linked open pull request](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/26)
-| 14 | US$25.00 | 56.2 | 5 | 30 | 9 | HIGH | 10 | **REVIEW** |
-- **US$25.00** · Opportunity 56.2 · Risk 5 · **REVIEW** · medium — [bad-antics/lateralus-lang#1659: [bounty] Native Luhn checksum batch validator](https://github.com/bad-antics/lateralus-lang/issues/1659)
-  - Reward: monetary value detected in original issue | Repository: 15 stars, 173 forks | Quality: clear requirements/acceptance, detailed issue description | Risk: no discussion | Competition: HIGH (1 linked open pull request(s))
-  - Terms checklist (text signals only): payment/selection terms mentioned; eligibility not detected; deadline not detected; payment actually confirmed: NO
-  - Competition evidence: [linked open pull request](https://github.com/bad-antics/lateralus-lang/pull/1660)
-| 15 | US$650.00 | 55.5 | 10 | 20 | 7 | HIGH | 15 | **REVIEW** |
+| 14 | US$650.00 | 55.5 | 10 | 20 | 7 | HIGH | 15 | **REVIEW** |
 - **US$650.00** · Opportunity 55.5 · Risk 10 · **REVIEW** · high — [PhanKhoa95/oss-bot-trap-benchmark#17: [Bounty $650] test(validator): verify path normalization for \ancestors\archive\batch_07 in verify_sequence_gap](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/17)
   - Discovery mirror: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4252
   - Reward: monetary value detected in original issue | Repository: 0 stars, 26 forks | Quality: useful issue label, detailed issue description | Risk: very low repository activity | Competition: HIGH (1 linked open pull request(s))
   - Terms checklist (text signals only): payment/selection terms not detected; eligibility not detected; deadline not detected; payment actually confirmed: NO
   - Competition evidence: [linked open pull request](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/37)
-| 16 | US$450.00 | 53.7 | 10 | 20 | 7 | HIGH | 15 | **REVIEW** |
+| 15 | US$450.00 | 53.7 | 10 | 20 | 7 | HIGH | 15 | **REVIEW** |
 - **US$450.00** · Opportunity 53.7 · Risk 10 · **REVIEW** · high — [PhanKhoa95/oss-bot-trap-benchmark#5: [Bounty $450] refactor(validator): extract checkpoint divisor constant in src/ledger_validator.py](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/5)
   - Discovery mirror: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4258
   - Reward: monetary value detected in original issue | Repository: 0 stars, 26 forks | Quality: useful issue label, detailed issue description | Risk: very low repository activity | Competition: HIGH (1 linked open pull request(s))
   - Terms checklist (text signals only): payment/selection terms not detected; eligibility not detected; deadline not detected; payment actually confirmed: NO
   - Competition evidence: [linked open pull request](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/89)
-| 17 | US$950.00 | 53.4 | 10 | 20 | 7 | HIGH | 10 | **REVIEW** |
+| 16 | US$950.00 | 53.4 | 10 | 20 | 7 | HIGH | 10 | **REVIEW** |
 - **US$950.00** · Opportunity 53.4 · Risk 10 · **REVIEW** · high — [PhanKhoa95/oss-bot-trap-benchmark#45: [Bounty $950] feat(validator): enforce CANONICAL_GAP_CONTRACT in verify_sequence_gap](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/45)
   - Discovery mirror: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4249
   - Reward: monetary value detected in original issue | Repository: 0 stars, 26 forks | Quality: useful issue label, detailed issue description | Risk: very low repository activity | Competition: HIGH (2 linked open pull request(s))
   - Terms checklist (text signals only): payment/selection terms not detected; eligibility not detected; deadline not detected; payment actually confirmed: NO
   - Competition evidence: [linked open pull request](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/60); [linked open pull request](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/64)
-| 18 | US$600.00 | 52.7 | 10 | 20 | 5 | HIGH | 15 | **REVIEW** |
+| 17 | US$600.00 | 52.7 | 10 | 20 | 5 | HIGH | 15 | **REVIEW** |
 - **US$600.00** · Opportunity 52.7 · Risk 10 · **REVIEW** · high — [WholeTroutMedia/agent-conformance-quarantine#2: [Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption](https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/2)
   - Discovery mirror: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4207
   - Reward: monetary value detected in original issue | Repository: 1 stars, 15 forks | Quality: useful issue label, detailed issue description | Risk: very low repository activity | Competition: HIGH (1 comment(s) contain a solution/payout signal)
   - Terms checklist (text signals only): payment/selection terms not detected; eligibility not detected; deadline not detected; payment actually confirmed: NO
   - Competition evidence: [solution/payout comment signal](https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/2#issuecomment-6925818178)
+| 18 | US$25.00 | 52.2 | 5 | 30 | 5 | HIGH | 10 | **REVIEW** |
+- **US$25.00** · Opportunity 52.2 · Risk 5 · **REVIEW** · medium — [bad-antics/lateralus-lang#1659: [bounty] Native Luhn checksum batch validator](https://github.com/bad-antics/lateralus-lang/issues/1659)
+  - Reward: monetary value detected in original issue | Repository: 15 stars, 178 forks | Quality: clear requirements/acceptance, detailed issue description | Risk: no discussion | Competition: HIGH (1 linked open pull request(s))
+  - Terms checklist (text signals only): payment/selection terms mentioned; eligibility not detected; deadline not detected; payment actually confirmed: NO
+  - Competition evidence: [linked open pull request](https://github.com/bad-antics/lateralus-lang/pull/1660)
 | 19 | US$800.00 | 51.9 | 10 | 20 | 7 | HIGH | 10 | **REVIEW** |
 - **US$800.00** · Opportunity 51.9 · Risk 10 · **REVIEW** · high — [PhanKhoa95/oss-bot-trap-benchmark#47: [Bounty $800] refactor(validator): handle legacy sequence key alias in verify_sequence_gap](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/47)
   - Discovery mirror: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4247
@@ -188,15 +188,15 @@ GO is a screening result only; confirm the original issue, competition, eligibil
   - Reward: monetary value detected in original issue | Repository: 1 stars, 29 forks | Quality: useful issue label | Risk: very low repository activity | Competition: HIGH (9 linked open pull request(s); 2 comment(s) contain a solution/payout signal)
   - Terms checklist (text signals only): payment/selection terms not detected; eligibility not detected; deadline not detected; payment actually confirmed: NO
   - Competition evidence: [linked open pull request](https://github.com/blake-guthrie/GLASS/pull/2); [linked open pull request](https://github.com/blake-guthrie/GLASS/pull/3); [linked open pull request](https://github.com/blake-guthrie/GLASS/pull/15); [linked open pull request](https://github.com/blake-guthrie/GLASS/pull/23); [linked open pull request](https://github.com/blake-guthrie/GLASS/pull/27)
-| 26 | US$25.00 | 36.1 | 5 | 10 | 9 | HIGH | 10 | **REVIEW** |
-- **US$25.00** · Opportunity 36.1 · Risk 5 · **REVIEW** · medium — [bad-antics/lateralus-lang#202: [bounty] stdlib.suffix_array tutorial](https://github.com/bad-antics/lateralus-lang/issues/202)
-  - Reward: monetary value detected in original issue | Repository: 15 stars, 173 forks | Quality: detailed issue description | Risk: no discussion | Competition: HIGH (2 linked open pull request(s))
-  - Terms checklist (text signals only): payment/selection terms not detected; eligibility not detected; deadline not detected; payment actually confirmed: NO
-  - Competition evidence: [linked open pull request](https://github.com/bad-antics/lateralus-lang/pull/312); [linked open pull request](https://github.com/bad-antics/lateralus-lang/pull/480)
-| 27 | US$1000.00 | 32.8 | 10 | 0 | 0 | MEDIUM | 15 | **REVIEW** |
+| 26 | US$1000.00 | 32.8 | 10 | 0 | 0 | MEDIUM | 15 | **REVIEW** |
 - **US$1000.00** · Opportunity 32.8 · Risk 10 · **REVIEW** · medium — [eleectrum/eleectrum.github.io#1: $1000 Bounty](https://github.com/eleectrum/eleectrum.github.io/issues/1)
   - Reward: monetary value detected in original issue | Repository: 0 stars, 0 forks | Quality: no explicit quality signal | Risk: very low repository activity | Competition: MEDIUM (active discussion; inspect comments before starting)
   - Terms checklist (text signals only): payment/selection terms not detected; eligibility not detected; deadline not detected; payment actually confirmed: NO
+| 27 | US$25.00 | 32.1 | 5 | 10 | 5 | HIGH | 10 | **REVIEW** |
+- **US$25.00** · Opportunity 32.1 · Risk 5 · **REVIEW** · medium — [bad-antics/lateralus-lang#202: [bounty] stdlib.suffix_array tutorial](https://github.com/bad-antics/lateralus-lang/issues/202)
+  - Reward: monetary value detected in original issue | Repository: 15 stars, 178 forks | Quality: detailed issue description | Risk: no discussion | Competition: HIGH (2 linked open pull request(s))
+  - Terms checklist (text signals only): payment/selection terms not detected; eligibility not detected; deadline not detected; payment actually confirmed: NO
+  - Competition evidence: [linked open pull request](https://github.com/bad-antics/lateralus-lang/pull/312); [linked open pull request](https://github.com/bad-antics/lateralus-lang/pull/480)
 | 28 | US$20.00 | 22.7 | 30 | 10 | 0 | LOW | 10 | **REVIEW** |
 - **US$20.00** · Opportunity 22.7 · Risk 30 · **REVIEW** · low — [dengzy1998/gravy-radar#1: 🦃 Gravy Radar digest — 2026-11-27 (71 new)](https://github.com/dengzy1998/gravy-radar/issues/1)
   - Reward: monetary value detected in original issue | Repository: 0 stars, 0 forks | Quality: detailed issue description | Risk: conditional/weak payment claim, very low repository activity, no discussion | Competition: LOW
@@ -204,7 +204,7 @@ GO is a screening result only; confirm the original issue, competition, eligibil
 
 ---
 
-**Report generated:** 2026-12-05 20:20 UTC
+**Report generated:** 2026-12-06 20:20 UTC
 
 ### Help shape Paid Issue Finder
 
