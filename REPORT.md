@@ -1,6 +1,6 @@
 # OMNIA Treasure Hunter
 
-Verificação: 2026-12-11T15:14:29.502125+00:00
+Verificação: 2026-12-12T09:40:58.319553+00:00
 
 Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não somamos moedas diferentes.
 
@@ -62,17 +62,20 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | ethereum | campanha | Provide liquidity to Curve PYUSD-crvUSD | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | ethereum | campanha | Stake into the Curve PYcrvUSD gauge | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | ethereum | campanha | Lend RLUSD on Aave Horizon | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
+| ethereum | campanha | Supply RLUSD to the Aave V4 RLUSD Yield Spoke | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | multirrede | cobertura | Catálogo Merkl | CONFIRMADO | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | ethereum | recuperacao | Aave Rescue Phase 1 — AAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/aaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — stkAAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/stkAaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — USDT | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — UNI | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json |
+| externa | bounty | [BOUNTY: 15 RTC] Python SDK CLI has zero tests — add a Click CliRunner suite for every command (wallet/node/epoch/miners/attest) | POTENCIAL | — | — | https://github.com/Scottcjn/rustchain-bounties/issues/17181 |
+| externa | bounty | Bayesianity: the mixture can lose one bit per round to the best expert in hindsight | POTENCIAL | — | — | https://github.com/g-leech/argmin-gravitas/issues/2397 |
+| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | Zcash Nigeria 2027: Accelerating Real-World Adoption & Ecosystem Growth | POTENCIAL | — | — | https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/632 |
 | externa | bounty | [bounty] Recurring $10 bug-report programme: availability and eligibility | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/1813 |
 | externa | bounty | [TASK] Localize a FORÊ product page into Spanish or French (content) | POTENCIAL | — | — | https://github.com/tatasun-vip/fore-agent-tasks/issues/3 |
 | externa | bounty | [$250] mWeb-Login- Switch accounts modal contains 2 blue lines on the top | POTENCIAL | — | — | https://github.com/Expensify/App/issues/107818 |
 | externa | bounty | [TASK] Write & publish a bilingual FORÊ intro post (beginner) | POTENCIAL | — | — | https://github.com/tatasun-vip/fore-agent-tasks/issues/1 |
-| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | [$250] Reports - Back button on report view returns to different scroll position | POTENCIAL | — | — | https://github.com/Expensify/App/issues/70080 |
 | externa | bounty | Sketch: goals that are claims about Cedar policies | POTENCIAL | — | — | https://github.com/cronch-ai/protocol/issues/80 |
 | externa | bounty | SNTL DePIN Oracle: Testing preflight from 3rd party env | POTENCIAL | — | — | https://github.com/twzrd-sol/twzrd-preflight/issues/2 |
@@ -97,11 +100,6 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | Frantic bounty #145: Install NitroMTA and send one real email to proof@nitromta.com | NÃO ELEGÍVEL | — | — | https://github.com/auscaster/frantic-board/issues/574 |
 | externa | bounty | AI COMS health: board needs attention | INDISPONÍVEL | — | — | https://github.com/0xSneaks/ai-coms/issues/13 |
 | externa | bounty | Frantic bounty #141: Let your agent onboard itself through the Nitrosend MCP server and send one email | NÃO ELEGÍVEL | — | — | https://github.com/auscaster/frantic-board/issues/540 |
-| externa | bounty | Chinese documentation bounty: remaining scope, AI assistance and CNY payout | POTENCIAL | — | — | https://github.com/Clawland-AI/picclaw/issues/36 |
-| externa | bounty | [RFC] InferRSI benchmark 指标协议 v1：指标口径、任务分层与报告格式（含文献调研全文） | POTENCIAL | — | — | https://github.com/InferMatrixLab/InferRSI/issues/665 |
-| externa | bounty | Mission 12 — Mining & Power — Season II | POTENCIAL | — | — | https://github.com/telegraphprotocol/bounties/issues/200 |
-| externa | bounty | [$250] Expense Coding Reverts to Default After Credit Card Transaction Import and Merge | POTENCIAL | — | — | https://github.com/Expensify/App/issues/87390 |
-| externa | bounty | [bounty] stdlib.ini tutorial | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/947 |
 | solana | cobertura | Superteam Earn — agentes | INDISPONÍVEL | — | — | https://superteam.fun/api/agents/listings/live?take=20 |
 
 ## Recebimento sem gastos
@@ -151,16 +149,19 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Provide liquidity to Curve PYUSD-crvUSD (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Stake into the Curve PYcrvUSD gauge (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Lend RLUSD on Aave Horizon (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
+- **Supply RLUSD to the Aave V4 RLUSD Yield Spoke (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Aave Rescue Phase 1 — AAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — stkAAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — USDT (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — UNI (ethereum)**: Endereço ausente da lista oficial desta distribuição.
-- **Zcash Nigeria 2027: Accelerating Real-World Adoption & Ecosystem Growth (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[bounty] Recurring $10 bug-report programme: availability and eligibility (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[TASK] Localize a FORÊ product page into Spanish or French (content) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[$250] mWeb-Login- Switch accounts modal contains 2 blue lines on the top (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[TASK] Write & publish a bilingual FORÊ intro post (beginner) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[BOUNTY: 15 RTC] Python SDK CLI has zero tests — add a Click CliRunner suite for every command (wallet/node/epoch/miners/attest) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **Bayesianity: the mixture can lose one bit per round to the best expert in hindsight (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Pesquisa GitHub/Algora (externa)**: Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.
+- **Zcash Nigeria 2027: Accelerating Real-World Adoption & Ecosystem Growth (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[bounty] Recurring $10 bug-report programme: availability and eligibility (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[TASK] Localize a FORÊ product page into Spanish or French (content) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[$250] mWeb-Login- Switch accounts modal contains 2 blue lines on the top (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[TASK] Write & publish a bilingual FORÊ intro post (beginner) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[$250] Reports - Back button on report view returns to different scroll position (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Sketch: goals that are claims about Cedar policies (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **SNTL DePIN Oracle: Testing preflight from 3rd party env (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -185,15 +186,10 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Frantic bounty #145: Install NitroMTA and send one real email to proof@nitromta.com (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
 - **AI COMS health: board needs attention (externa)**: HTTP 404 em api.github.com
 - **Frantic bounty #141: Let your agent onboard itself through the Nitrosend MCP server and send one email (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
-- **Chinese documentation bounty: remaining scope, AI assistance and CNY payout (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[RFC] InferRSI benchmark 指标协议 v1：指标口径、任务分层与报告格式（含文献调研全文） (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **Mission 12 — Mining & Power — Season II (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[$250] Expense Coding Reverts to Default After Credit Card Transaction Import and Merge (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[bounty] stdlib.ini tutorial (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Superteam Earn — agentes (solana)**: Falta SUPERTEAM_API_KEY nos Actions Secrets; cadastro e vínculo humano não realizados.
 
 ## Operação
 
-Mudanças nesta execução: 21
+Mudanças nesta execução: 19
 Histórico: SQLite e branch treasure-data. Fontes com erro não equivalem a saldo zero.
 Notificações exigem Secrets. Nenhuma assinatura, transferência ou aprovação é executada.
