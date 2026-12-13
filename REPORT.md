@@ -1,6 +1,6 @@
 # OMNIA Treasure Hunter
 
-Verificação: 2026-12-12T09:40:58.319553+00:00
+Verificação: 2026-12-13T04:32:35.991394+00:00
 
 Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não somamos moedas diferentes.
 
@@ -69,8 +69,8 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | ethereum | recuperacao | Aave Rescue Phase 1 — USDT | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — UNI | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json |
 | externa | bounty | [BOUNTY: 15 RTC] Python SDK CLI has zero tests — add a Click CliRunner suite for every command (wallet/node/epoch/miners/attest) | POTENCIAL | — | — | https://github.com/Scottcjn/rustchain-bounties/issues/17181 |
-| externa | bounty | Bayesianity: the mixture can lose one bit per round to the best expert in hindsight | POTENCIAL | — | — | https://github.com/g-leech/argmin-gravitas/issues/2397 |
 | externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
+| externa | bounty | Bayesianity: the mixture can lose one bit per round to the best expert in hindsight | POTENCIAL | — | — | https://github.com/g-leech/argmin-gravitas/issues/2397 |
 | externa | bounty | Zcash Nigeria 2027: Accelerating Real-World Adoption & Ecosystem Growth | POTENCIAL | — | — | https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/632 |
 | externa | bounty | [bounty] Recurring $10 bug-report programme: availability and eligibility | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/1813 |
 | externa | bounty | [TASK] Localize a FORÊ product page into Spanish or French (content) | POTENCIAL | — | — | https://github.com/tatasun-vip/fore-agent-tasks/issues/3 |
@@ -80,7 +80,7 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | Sketch: goals that are claims about Cedar policies | POTENCIAL | — | — | https://github.com/cronch-ai/protocol/issues/80 |
 | externa | bounty | SNTL DePIN Oracle: Testing preflight from 3rd party env | POTENCIAL | — | — | https://github.com/twzrd-sol/twzrd-preflight/issues/2 |
 | externa | bounty | [bug bounty] Duplicated "order" in BUILDING Cygwin note | NÃO ELEGÍVEL | — | — | https://github.com/Tarsnap/spiped/issues/474 |
-| externa | bounty | [wildcard] The expressiveness census: port real Go programs to .hy and count what Tier-0 forces you to rewrite | POTENCIAL | — | — | https://github.com/limitlessprojects/Go-Hybrid/issues/4739 |
+| externa | bounty | [wildcard] The expressiveness census: port real Go programs to .hy and count what Tier-0 forces you to rewrite | INDISPONÍVEL | — | — | https://github.com/limitlessprojects/Go-Hybrid/issues/4739 |
 | externa | bounty | Backlog: what is not finished | POTENCIAL | — | — | https://github.com/rohan2pt0/ai-cloud-cyber-range/issues/127 |
 | externa | bounty | [Bug bounty] `transfer()` throws a raw TypeError instead of `InvalidCurrencyError` when `currency` is `null`, `undefined`, or a string | POTENCIAL | — | — | https://github.com/paraspell/xcm-tools/issues/2746 |
 | externa | bounty | [Bug Bounty] Classic Liquidity table shows $NaN for position value and $0 for positive average daily traded value | POTENCIAL | — | — | https://github.com/Ayush441-python/AUREN/issues/500 |
@@ -98,8 +98,6 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | [Bug Bounty] Stress comparison table shows a 20% loss as 0.2% | POTENCIAL | — | — | https://github.com/Ayush441-python/AUREN/issues/50 |
 | externa | bounty | Crafting a Comprehensive Tutorial for Vectara Chat | POTENCIAL | — | — | https://github.com/lablab-ai/community-content/issues/462 |
 | externa | bounty | Frantic bounty #145: Install NitroMTA and send one real email to proof@nitromta.com | NÃO ELEGÍVEL | — | — | https://github.com/auscaster/frantic-board/issues/574 |
-| externa | bounty | AI COMS health: board needs attention | INDISPONÍVEL | — | — | https://github.com/0xSneaks/ai-coms/issues/13 |
-| externa | bounty | Frantic bounty #141: Let your agent onboard itself through the Nitrosend MCP server and send one email | NÃO ELEGÍVEL | — | — | https://github.com/auscaster/frantic-board/issues/540 |
 | solana | cobertura | Superteam Earn — agentes | INDISPONÍVEL | — | — | https://superteam.fun/api/agents/listings/live?take=20 |
 
 ## Recebimento sem gastos
@@ -155,8 +153,8 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Aave Rescue Phase 1 — USDT (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — UNI (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **[BOUNTY: 15 RTC] Python SDK CLI has zero tests — add a Click CliRunner suite for every command (wallet/node/epoch/miners/attest) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **Bayesianity: the mixture can lose one bit per round to the best expert in hindsight (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Pesquisa GitHub/Algora (externa)**: Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.
+- **Bayesianity: the mixture can lose one bit per round to the best expert in hindsight (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Zcash Nigeria 2027: Accelerating Real-World Adoption & Ecosystem Growth (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bounty] Recurring $10 bug-report programme: availability and eligibility (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[TASK] Localize a FORÊ product page into Spanish or French (content) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -166,7 +164,7 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Sketch: goals that are claims about Cedar policies (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **SNTL DePIN Oracle: Testing preflight from 3rd party env (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bug bounty] Duplicated "order" in BUILDING Cygwin note (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
-- **[wildcard] The expressiveness census: port real Go programs to .hy and count what Tier-0 forces you to rewrite (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[wildcard] The expressiveness census: port real Go programs to .hy and count what Tier-0 forces you to rewrite (externa)**: HTTP 404 em api.github.com
 - **Backlog: what is not finished (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[Bug bounty] `transfer()` throws a raw TypeError instead of `InvalidCurrencyError` when `currency` is `null`, `undefined`, or a string (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[Bug Bounty] Classic Liquidity table shows $NaN for position value and $0 for positive average daily traded value (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -184,12 +182,10 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **[Bug Bounty] Stress comparison table shows a 20% loss as 0.2% (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Crafting a Comprehensive Tutorial for Vectara Chat (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Frantic bounty #145: Install NitroMTA and send one real email to proof@nitromta.com (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
-- **AI COMS health: board needs attention (externa)**: HTTP 404 em api.github.com
-- **Frantic bounty #141: Let your agent onboard itself through the Nitrosend MCP server and send one email (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
 - **Superteam Earn — agentes (solana)**: Falta SUPERTEAM_API_KEY nos Actions Secrets; cadastro e vínculo humano não realizados.
 
 ## Operação
 
-Mudanças nesta execução: 19
+Mudanças nesta execução: 12
 Histórico: SQLite e branch treasure-data. Fontes com erro não equivalem a saldo zero.
 Notificações exigem Secrets. Nenhuma assinatura, transferência ou aprovação é executada.
