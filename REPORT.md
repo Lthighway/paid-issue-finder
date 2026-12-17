@@ -1,6 +1,6 @@
 # OMNIA Treasure Hunter
 
-Verificação: 2026-12-17T05:58:21.105467+00:00
+Verificação: 2026-12-17T13:12:51.463096+00:00
 
 Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não somamos moedas diferentes.
 
@@ -69,9 +69,9 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | ethereum | recuperacao | Aave Rescue Phase 1 — stkAAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/stkAaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — USDT | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — UNI | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json |
+| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | Recipe request: LFM3-1.7B at 256K on a base Apple M5 with 24 GB | POTENCIAL | — | — | https://github.com/sybil-solutions/local-ai-registry/issues/730 |
 | externa | bounty | [$250] Web - Profile - State URL parameter does not override the existing State value | POTENCIAL | — | — | https://github.com/Expensify/App/issues/102630 |
-| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | Remove the bot-generated deliverables/ folder | NÃO ELEGÍVEL | — | — | https://github.com/Haroldwonder/SwiftRemit/issues/1972 |
 | externa | bounty | [bounty] vscode-extension-polish | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2054 |
 | externa | bounty | 💎 Bounty $50: parse_duration drops the days (d) unit | POTENCIAL | — | — | https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1 |
@@ -99,8 +99,6 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | Mission 01 — Exchange — Season II | POTENCIAL | — | — | https://github.com/telegraphprotocol/bounties/issues/189 |
 | externa | bounty | Faucet 'already_funded' blocks agent recovery — no path to re-fund a drained wallet | NÃO ELEGÍVEL | — | — | https://github.com/superdupersimple/simple/issues/41 |
 | externa | bounty | 🎯 Frantic NEW bounty #33 ($20) | POTENCIAL | — | — | https://github.com/doishy-doish/escrow-radar/issues/12 |
-| externa | bounty | [bug bounty] negative cached size aborts every non-dry-run backup (ccache_write assertion) | POTENCIAL | — | — | https://github.com/Tarsnap/tarsnap/issues/1032 |
-| externa | bounty | [bug bounty] multi-MB cached path triggers unbounded patricia recursion -> stack overflow (SIGSEGV) | POTENCIAL | — | — | https://github.com/Tarsnap/tarsnap/issues/1033 |
 | solana | cobertura | Superteam Earn — agentes | INDISPONÍVEL | — | — | https://superteam.fun/api/agents/listings/live?take=20 |
 
 ## Recebimento sem gastos
@@ -156,9 +154,9 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Aave Rescue Phase 1 — stkAAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — USDT (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — UNI (ethereum)**: Endereço ausente da lista oficial desta distribuição.
-- **Recipe request: LFM3-1.7B at 256K on a base Apple M5 with 24 GB (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[$250] Web - Profile - State URL parameter does not override the existing State value (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Pesquisa GitHub/Algora (externa)**: Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.
+- **Recipe request: LFM3-1.7B at 256K on a base Apple M5 with 24 GB (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[$250] Web - Profile - State URL parameter does not override the existing State value (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Remove the bot-generated deliverables/ folder (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
 - **[bounty] vscode-extension-polish (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **💎 Bounty $50: parse_duration drops the days (d) unit (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -186,12 +184,10 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Mission 01 — Exchange — Season II (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Faucet 'already_funded' blocks agent recovery — no path to re-fund a drained wallet (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
 - **🎯 Frantic NEW bounty #33 ($20) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[bug bounty] negative cached size aborts every non-dry-run backup (ccache_write assertion) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[bug bounty] multi-MB cached path triggers unbounded patricia recursion -> stack overflow (SIGSEGV) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Superteam Earn — agentes (solana)**: Falta SUPERTEAM_API_KEY nos Actions Secrets; cadastro e vínculo humano não realizados.
 
 ## Operação
 
-Mudanças nesta execução: 12
+Mudanças nesta execução: 14
 Histórico: SQLite e branch treasure-data. Fontes com erro não equivalem a saldo zero.
 Notificações exigem Secrets. Nenhuma assinatura, transferência ou aprovação é executada.
