@@ -1,6 +1,6 @@
 # OMNIA Treasure Hunter
 
-Verificação: 2026-12-20T05:08:22.207769+00:00
+Verificação: 2026-12-20T12:25:25.150771+00:00
 
 Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não somamos moedas diferentes.
 
@@ -11,8 +11,8 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | bitcoin | saldo | Saldo BTC confirmado | CONFIRMADO | 0 | BTC | https://mempool.space/api/address/bc1qvtuhezyjkvrwgxcsvhrnc2k7r8vzr3mewus6mk |
 | bitcoin | historico | Transações BTC | CONFIRMADO | — | — | https://mempool.space/api/address/bc1qvtuhezyjkvrwgxcsvhrnc2k7r8vzr3mewus6mk/txs |
 | ethereum | saldo | Saldo nativo | CONFIRMADO | 0 | ETH | https://ethereum-rpc.publicnode.com |
-| ethereum | historico | Transações recentes | CONFIRMADO | — | — | https://eth.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/transactions |
-| ethereum | cobertura | Cobertura de tokens | CONFIRMADO | — | — | https://eth.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/tokens |
+| ethereum | historico | Consulta historico | INDISPONÍVEL | — | — | https://eth.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/transactions |
+| ethereum | token | Consulta token | INDISPONÍVEL | — | — | https://eth.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/tokens |
 | ethereum | cobertura | Merkl: consulta por endereço | CONFIRMADO | — | — | https://api.merkl.xyz/v4/users/0xb70401fc0f2922e10728bd70856c8e68e1ccc27c/rewards?chainId=1 |
 | base | saldo | Saldo nativo | CONFIRMADO | 0 | ETH | https://mainnet.base.org |
 | base | historico | Consulta historico | INDISPONÍVEL | — | — | https://base.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/transactions |
@@ -67,10 +67,10 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | ethereum | recuperacao | Aave Rescue Phase 1 — stkAAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/stkAaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — USDT | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — UNI | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json |
+| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | [bounty] Python port — critical path method (CPM) scheduling | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2454 |
 | externa | bounty | [bounty] Python port — detect offsetting packing errors and overweight cartons | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2431 |
 | externa | bounty | [bounty] Python port: largest all-ones square in a binary grid | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2434 |
-| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | Zcash Global en Español 2027 | POTENCIAL | — | — | https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/677 |
 | externa | bounty | Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) | POTENCIAL | — | — | https://github.com/HiveForensics-AI/knolo-core/issues/294 |
 | externa | bounty | [bounty] micro-algorithm-xor-basis | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2474 |
@@ -97,8 +97,6 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | [bounty] Recurring $10 bug-report programme: availability and eligibility | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/1813 |
 | externa | bounty | [TASK] Localize a FORÊ product page into Spanish or French (content) | POTENCIAL | — | — | https://github.com/tatasun-vip/fore-agent-tasks/issues/3 |
 | externa | bounty | [$250] mWeb-Login- Switch accounts modal contains 2 blue lines on the top | POTENCIAL | — | — | https://github.com/Expensify/App/issues/107818 |
-| externa | bounty | [TASK] Write & publish a bilingual FORÊ intro post (beginner) | POTENCIAL | — | — | https://github.com/tatasun-vip/fore-agent-tasks/issues/1 |
-| externa | bounty | [$250] Reports - Back button on report view returns to different scroll position | POTENCIAL | — | — | https://github.com/Expensify/App/issues/70080 |
 | solana | cobertura | Superteam Earn — agentes | INDISPONÍVEL | — | — | https://superteam.fun/api/agents/listings/live?take=20 |
 
 ## Recebimento sem gastos
@@ -108,8 +106,8 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 ## Evidências e limitações
 
 - **Transações BTC (bitcoin)**: Últimas 25 transações; Ordinals/Runes não indexados.
-- **Transações recentes (ethereum)**: Inatividade >=180 dias é indício; não prova esquecimento. Histórico limitado a 3 páginas.
-- **Cobertura de tokens (ethereum)**: Máximo 3 páginas; truncamento explícito.
+- **Consulta historico (ethereum)**: HTTP 403 em eth.blockscout.com
+- **Consulta token (ethereum)**: HTTP 403 em eth.blockscout.com
 - **Merkl: consulta por endereço (ethereum)**: Consulta bem-sucedida; lista vazia não exclui outros programas.
 - **Consulta historico (base)**: HTTP 403 em base.blockscout.com
 - **Consulta token (base)**: HTTP 403 em base.blockscout.com
@@ -152,10 +150,10 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Aave Rescue Phase 1 — stkAAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — USDT (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — UNI (ethereum)**: Endereço ausente da lista oficial desta distribuição.
-- **[bounty] Python port — critical path method (CPM) scheduling (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[bounty] Python port — detect offsetting packing errors and overweight cartons (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[bounty] Python port: largest all-ones square in a binary grid (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Pesquisa GitHub/Algora (externa)**: Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.
+- **[bounty] Python port — critical path method (CPM) scheduling (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[bounty] Python port — detect offsetting packing errors and overweight cartons (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[bounty] Python port: largest all-ones square in a binary grid (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Zcash Global en Español 2027 (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bounty] micro-algorithm-xor-basis (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -182,12 +180,10 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **[bounty] Recurring $10 bug-report programme: availability and eligibility (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[TASK] Localize a FORÊ product page into Spanish or French (content) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[$250] mWeb-Login- Switch accounts modal contains 2 blue lines on the top (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[TASK] Write & publish a bilingual FORÊ intro post (beginner) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[$250] Reports - Back button on report view returns to different scroll position (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Superteam Earn — agentes (solana)**: Falta SUPERTEAM_API_KEY nos Actions Secrets; cadastro e vínculo humano não realizados.
 
 ## Operação
 
-Mudanças nesta execução: 18
+Mudanças nesta execução: 14
 Histórico: SQLite e branch treasure-data. Fontes com erro não equivalem a saldo zero.
 Notificações exigem Secrets. Nenhuma assinatura, transferência ou aprovação é executada.
