@@ -1,6 +1,6 @@
 # OMNIA Treasure Hunter
 
-Verificação: 2026-12-19T21:24:40.225329+00:00
+Verificação: 2026-12-20T05:08:22.207769+00:00
 
 Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não somamos moedas diferentes.
 
@@ -38,7 +38,7 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | solana | cobertura | tokens | CONFIRMADO | — | — | https://api.mainnet-beta.solana.com |
 | solana | cobertura | tokens2022 | CONFIRMADO | — | — | https://api.mainnet-beta.solana.com |
 | stellar | token | USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN | POTENCIAL | 0.0000000 | USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN | https://horizon.stellar.org/accounts/GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU |
-| stellar | saldo | XLM | CONFIRMADO | 360.1693194 | XLM | https://horizon.stellar.org/accounts/GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU |
+| stellar | saldo | XLM | CONFIRMADO | 39.9999900 | XLM | https://horizon.stellar.org/accounts/GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU |
 | stellar | historico | Transações XLM | CONFIRMADO | — | — | https://horizon.stellar.org/accounts/GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU/transactions?order=desc&limit=100 |
 | stellar | recompensa | Claimable balance | POTENCIAL | 20.0000000 | XLMWRAPPED:GAUCPLSPBJKOSN7WZK6SDD2BYPQMC3YSWMLX4XXY7S4JPQFLJXEINDUS | https://horizon.stellar.org/claimable_balances/0000000029c5f7e2905584c2cc2eebfd20ad15604c2a6d8ddef6bf2fe24e8eb1e2900482 |
 | stellar | recompensa | Claimable balance | POTENCIAL | 20.0000000 | XLMWRAPPED:GAUCPLSPBJKOSN7WZK6SDD2BYPQMC3YSWMLX4XXY7S4JPQFLJXEINDUS | https://horizon.stellar.org/claimable_balances/000000006b7d0781acf2dfba3b07350df7f81bb178280d523a9a50a6893b16263cf7f628 |
@@ -57,8 +57,8 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | ethereum | campanha | Supply to Paypal USD Main V2 vault on Morpho on Ethereum | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | ethereum | campanha | Supply RLUSD to the Aave V4 Sentora Hub | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | base | campanha | Supply to Steakhouse High Yield USDC Edition V2 vault on Morpho from Coinbase | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
-| ethereum | campanha | Lend RLUSD on Aave Horizon | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | ethereum | campanha | Supply RLUSD to the Aave V4 RLUSD Yield Spoke | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
+| ethereum | campanha | Lend RLUSD on Aave Horizon | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | base | campanha | Supply USDC on USDe/USDC 91.5% | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | ethereum | campanha | Deposit SPK in Spark | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | ethereum | campanha | Provide liquidity to Curve PYUSD-crvUSD | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
@@ -67,14 +67,16 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | ethereum | recuperacao | Aave Rescue Phase 1 — stkAAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/stkAaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — USDT | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — UNI | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json |
+| externa | bounty | [bounty] Python port — critical path method (CPM) scheduling | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2454 |
+| externa | bounty | [bounty] Python port — detect offsetting packing errors and overweight cartons | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2431 |
+| externa | bounty | [bounty] Python port: largest all-ones square in a binary grid | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2434 |
+| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | Zcash Global en Español 2027 | POTENCIAL | — | — | https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/677 |
 | externa | bounty | Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) | POTENCIAL | — | — | https://github.com/HiveForensics-AI/knolo-core/issues/294 |
 | externa | bounty | [bounty] micro-algorithm-xor-basis | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2474 |
 | externa | bounty | [BOUNTY: 20 RTC] Spend RTC from the SDK: `rustchain services list/buy/use` against BoTTube /api/rtc/* (with one real 3-RTC purchase as proof) | POTENCIAL | — | — | https://github.com/Scottcjn/rustchain-bounties/issues/17183 |
-| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | [bounty] [Bug] PatternParser rejects negative upper bounds in -5..-1 and -5..<-1 | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2462 |
 | externa | bounty | [bounty] bug-report: `let` immutability is not enforced — reassigning an immutable binding compiles and runs | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2465 |
-| externa | bounty | [bounty] Python port: largest all-ones square in a binary grid | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2434 |
 | externa | bounty | Scope question: $100 benchmark suite after #167 | NÃO ELEGÍVEL | — | — | https://github.com/star-ga/mind/issues/416 |
 | externa | bounty | AI Daily Digest — 2026-12-18 | POTENCIAL | — | — | https://github.com/diclogic/ai-daily-digest/issues/247 |
 | externa | bounty | [bounty] linear_regression silently returns zero slope when cross-products underflow | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2416 |
@@ -97,9 +99,6 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | [$250] mWeb-Login- Switch accounts modal contains 2 blue lines on the top | POTENCIAL | — | — | https://github.com/Expensify/App/issues/107818 |
 | externa | bounty | [TASK] Write & publish a bilingual FORÊ intro post (beginner) | POTENCIAL | — | — | https://github.com/tatasun-vip/fore-agent-tasks/issues/1 |
 | externa | bounty | [$250] Reports - Back button on report view returns to different scroll position | POTENCIAL | — | — | https://github.com/Expensify/App/issues/70080 |
-| externa | bounty | Sketch: goals that are claims about Cedar policies | POTENCIAL | — | — | https://github.com/cronch-ai/protocol/issues/80 |
-| externa | bounty | SNTL DePIN Oracle: Testing preflight from 3rd party env | POTENCIAL | — | — | https://github.com/twzrd-sol/twzrd-preflight/issues/2 |
-| externa | bounty | [bug bounty] Duplicated "order" in BUILDING Cygwin note | NÃO ELEGÍVEL | — | — | https://github.com/Tarsnap/spiped/issues/474 |
 | solana | cobertura | Superteam Earn — agentes | INDISPONÍVEL | — | — | https://superteam.fun/api/agents/listings/live?take=20 |
 
 ## Recebimento sem gastos
@@ -144,8 +143,8 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Supply to Paypal USD Main V2 vault on Morpho on Ethereum (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Supply RLUSD to the Aave V4 Sentora Hub (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Supply to Steakhouse High Yield USDC Edition V2 vault on Morpho from Coinbase (base)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
-- **Lend RLUSD on Aave Horizon (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Supply RLUSD to the Aave V4 RLUSD Yield Spoke (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
+- **Lend RLUSD on Aave Horizon (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Supply USDC on USDe/USDC 91.5% (base)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Deposit SPK in Spark (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Provide liquidity to Curve PYUSD-crvUSD (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
@@ -153,14 +152,16 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Aave Rescue Phase 1 — stkAAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — USDT (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — UNI (ethereum)**: Endereço ausente da lista oficial desta distribuição.
-- **Zcash Global en Español 2027 (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[bounty] micro-algorithm-xor-basis (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[BOUNTY: 20 RTC] Spend RTC from the SDK: `rustchain services list/buy/use` against BoTTube /api/rtc/* (with one real 3-RTC purchase as proof) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[bounty] Python port — critical path method (CPM) scheduling (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[bounty] Python port — detect offsetting packing errors and overweight cartons (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[bounty] Python port: largest all-ones square in a binary grid (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Pesquisa GitHub/Algora (externa)**: Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.
+- **Zcash Global en Español 2027 (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[bounty] micro-algorithm-xor-basis (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[BOUNTY: 20 RTC] Spend RTC from the SDK: `rustchain services list/buy/use` against BoTTube /api/rtc/* (with one real 3-RTC purchase as proof) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bounty] [Bug] PatternParser rejects negative upper bounds in -5..-1 and -5..<-1 (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bounty] bug-report: `let` immutability is not enforced — reassigning an immutable binding compiles and runs (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[bounty] Python port: largest all-ones square in a binary grid (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Scope question: $100 benchmark suite after #167 (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
 - **AI Daily Digest — 2026-12-18 (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bounty] linear_regression silently returns zero slope when cross-products underflow (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -183,13 +184,10 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **[$250] mWeb-Login- Switch accounts modal contains 2 blue lines on the top (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[TASK] Write & publish a bilingual FORÊ intro post (beginner) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[$250] Reports - Back button on report view returns to different scroll position (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **Sketch: goals that are claims about Cedar policies (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **SNTL DePIN Oracle: Testing preflight from 3rd party env (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[bug bounty] Duplicated "order" in BUILDING Cygwin note (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
 - **Superteam Earn — agentes (solana)**: Falta SUPERTEAM_API_KEY nos Actions Secrets; cadastro e vínculo humano não realizados.
 
 ## Operação
 
-Mudanças nesta execução: 16
+Mudanças nesta execução: 18
 Histórico: SQLite e branch treasure-data. Fontes com erro não equivalem a saldo zero.
 Notificações exigem Secrets. Nenhuma assinatura, transferência ou aprovação é executada.
