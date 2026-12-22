@@ -1,6 +1,6 @@
 # OMNIA Treasure Hunter
 
-Verificação: 2026-12-22T00:41:39.980628+00:00
+Verificação: 2026-12-22T14:09:52.945509+00:00
 
 Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não somamos moedas diferentes.
 
@@ -23,8 +23,8 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | arbitrum | token | Consulta token | INDISPONÍVEL | — | — | https://arbitrum.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/tokens |
 | arbitrum | cobertura | Merkl: consulta por endereço | CONFIRMADO | — | — | https://api.merkl.xyz/v4/users/0xb70401fc0f2922e10728bd70856c8e68e1ccc27c/rewards?chainId=42161 |
 | optimism | saldo | Saldo nativo | CONFIRMADO | 0 | ETH | https://mainnet.optimism.io |
-| optimism | historico | Transações recentes | CONFIRMADO | — | — | https://optimism.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/transactions |
-| optimism | cobertura | Cobertura de tokens | CONFIRMADO | — | — | https://optimism.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/tokens |
+| optimism | historico | Consulta historico | INDISPONÍVEL | — | — | https://optimism.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/transactions |
+| optimism | token | Consulta token | INDISPONÍVEL | — | — | https://optimism.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/tokens |
 | optimism | cobertura | Merkl: consulta por endereço | CONFIRMADO | — | — | https://api.merkl.xyz/v4/users/0xb70401fc0f2922e10728bd70856c8e68e1ccc27c/rewards?chainId=10 |
 | polygon | saldo | Saldo nativo | CONFIRMADO | 0 | POL | https://polygon-bor-rpc.publicnode.com |
 | polygon | historico | Consulta historico | INDISPONÍVEL | — | — | https://polygon.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/transactions |
@@ -38,7 +38,7 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | solana | cobertura | tokens | CONFIRMADO | — | — | https://api.mainnet-beta.solana.com |
 | solana | cobertura | tokens2022 | CONFIRMADO | — | — | https://api.mainnet-beta.solana.com |
 | stellar | token | USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN | POTENCIAL | 0.0000000 | USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN | https://horizon.stellar.org/accounts/GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU |
-| stellar | saldo | XLM | CONFIRMADO | 39.9999700 | XLM | https://horizon.stellar.org/accounts/GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU |
+| stellar | saldo | XLM | CONFIRMADO | 39.9999900 | XLM | https://horizon.stellar.org/accounts/GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU |
 | stellar | historico | Transações XLM | CONFIRMADO | — | — | https://horizon.stellar.org/accounts/GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU/transactions?order=desc&limit=100 |
 | stellar | recompensa | Claimable balance | POTENCIAL | 20.0000000 | XLMWRAPPED:GAUCPLSPBJKOSN7WZK6SDD2BYPQMC3YSWMLX4XXY7S4JPQFLJXEINDUS | https://horizon.stellar.org/claimable_balances/0000000029c5f7e2905584c2cc2eebfd20ad15604c2a6d8ddef6bf2fe24e8eb1e2900482 |
 | stellar | recompensa | Claimable balance | POTENCIAL | 20.0000000 | XLMWRAPPED:GAUCPLSPBJKOSN7WZK6SDD2BYPQMC3YSWMLX4XXY7S4JPQFLJXEINDUS | https://horizon.stellar.org/claimable_balances/000000006b7d0781acf2dfba3b07350df7f81bb178280d523a9a50a6893b16263cf7f628 |
@@ -68,6 +68,9 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | ethereum | recuperacao | Aave Rescue Phase 1 — USDT | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — UNI | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json |
 | externa | bounty | Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) | POTENCIAL | — | — | https://github.com/HiveForensics-AI/knolo-core/issues/294 |
+| externa | bounty | Sorting getPolityFaiths() for display reverses a later treaty modifier and ends a trade pact on day 5 | POTENCIAL | — | — | https://github.com/its-not-rocket-science/ananke/issues/338 |
+| externa | bounty | [Question] API integration bounty — any of the six slots still open? | POTENCIAL | — | — | https://github.com/Ayush441-python/AUREN/issues/668 |
+| externa | bounty | [bounty] std.net.firewall tutorial | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2720 |
 | externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | [BOUNTY CLAIM] Fix double-counted entry fee in scripts/optimize/simulate.py ($50) | POTENCIAL | — | — | https://github.com/NoFxAiOS/nofx/issues/1639 |
 | externa | bounty | [bounty] Python port — critical path method (CPM) scheduling | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2454 |
@@ -115,8 +118,8 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Consulta historico (arbitrum)**: HTTP 403 em arbitrum.blockscout.com
 - **Consulta token (arbitrum)**: HTTP 403 em arbitrum.blockscout.com
 - **Merkl: consulta por endereço (arbitrum)**: Consulta bem-sucedida; lista vazia não exclui outros programas.
-- **Transações recentes (optimism)**: Inatividade >=180 dias é indício; não prova esquecimento. Histórico limitado a 3 páginas.
-- **Cobertura de tokens (optimism)**: Máximo 3 páginas; truncamento explícito.
+- **Consulta historico (optimism)**: HTTP 403 em optimism.blockscout.com
+- **Consulta token (optimism)**: HTTP 403 em optimism.blockscout.com
 - **Merkl: consulta por endereço (optimism)**: Consulta bem-sucedida; lista vazia não exclui outros programas.
 - **Consulta historico (polygon)**: HTTP 403 em polygon.blockscout.com
 - **Consulta token (polygon)**: HTTP 403 em polygon.blockscout.com
@@ -151,6 +154,9 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Aave Rescue Phase 1 — USDT (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — UNI (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **Sorting getPolityFaiths() for display reverses a later treaty modifier and ends a trade pact on day 5 (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[Question] API integration bounty — any of the six slots still open? (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[bounty] std.net.firewall tutorial (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Pesquisa GitHub/Algora (externa)**: Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.
 - **[BOUNTY CLAIM] Fix double-counted entry fee in scripts/optimize/simulate.py ($50) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bounty] Python port — critical path method (CPM) scheduling (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -184,6 +190,6 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 
 ## Operação
 
-Mudanças nesta execução: 11
+Mudanças nesta execução: 15
 Histórico: SQLite e branch treasure-data. Fontes com erro não equivalem a saldo zero.
 Notificações exigem Secrets. Nenhuma assinatura, transferência ou aprovação é executada.
