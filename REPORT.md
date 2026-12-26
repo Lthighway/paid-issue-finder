@@ -1,6 +1,6 @@
 # OMNIA Treasure Hunter
 
-Verificação: 2026-12-26T05:59:22.196856+00:00
+Verificação: 2026-12-26T13:13:28.455504+00:00
 
 Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não somamos moedas diferentes.
 
@@ -66,10 +66,13 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | ethereum | recuperacao | Aave Rescue Phase 1 — stkAAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/stkAaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — USDT | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — UNI | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json |
+| externa | bounty | [Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a JSON — US$50 | POTENCIAL | — | — | https://github.com/firecrawl/firecrawl/issues/6679 |
+| externa | bounty | [Bounty Proposal][Docs] Thai (th) README + getting-started guide — $50 proposal | POTENCIAL | — | — | https://github.com/liana-banyan/librarian-mcp/issues/78 |
+| externa | bounty | Swarm health | POTENCIAL | — | — | https://github.com/ethereum/pq-chain-analysis/issues/209 |
+| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | Grant Application - Zcash Light-Client Metadata and Viewing-Key Safety Test Harness | POTENCIAL | — | — | https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/703 |
 | externa | bounty | Backlog: what is not finished | POTENCIAL | — | — | https://github.com/rohan2pt0/ai-cloud-cyber-range/issues/127 |
 | externa | bounty | [bounty] Python port — Kubernetes quota drift summary | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2901 |
-| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | [bounty] Linter reports 'mut' as unused variable for every 'let mut' | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2866 |
 | externa | bounty | Bounty proposal: preserve product rows in CR-only CSV exports | POTENCIAL | — | — | https://github.com/vivirony955/ShopVerse/issues/57 |
 | externa | bounty | Asking: would a Simplified Chinese README (README.zh-CN.md) be eligible for a $200 bounty? | POTENCIAL | — | — | https://github.com/jhipster/jhipster-registry/issues/672 |
@@ -96,9 +99,6 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | [Question] API integration bounty — any of the six slots still open? | POTENCIAL | — | — | https://github.com/Ayush441-python/AUREN/issues/668 |
 | externa | bounty | [bounty] std.net.firewall tutorial | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2720 |
 | externa | bounty | [BOUNTY CLAIM] Fix double-counted entry fee in scripts/optimize/simulate.py ($50) | POTENCIAL | — | — | https://github.com/NoFxAiOS/nofx/issues/1639 |
-| externa | bounty | [bounty] Python port — critical path method (CPM) scheduling | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2454 |
-| externa | bounty | [bounty] Python port — detect offsetting packing errors and overweight cartons | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2431 |
-| externa | bounty | [bounty] Python port: largest all-ones square in a binary grid | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2434 |
 | solana | cobertura | Superteam Earn — agentes | INDISPONÍVEL | — | — | https://superteam.fun/api/agents/listings/live?take=20 |
 
 ## Recebimento sem gastos
@@ -151,10 +151,13 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Aave Rescue Phase 1 — stkAAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — USDT (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — UNI (ethereum)**: Endereço ausente da lista oficial desta distribuição.
-- **Grant Application - Zcash Light-Client Metadata and Viewing-Key Safety Test Harness (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **Backlog: what is not finished (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[bounty] Python port — Kubernetes quota drift summary (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a JSON — US$50 (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[Bounty Proposal][Docs] Thai (th) README + getting-started guide — $50 proposal (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **Swarm health (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Pesquisa GitHub/Algora (externa)**: Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.
+- **Grant Application - Zcash Light-Client Metadata and Viewing-Key Safety Test Harness (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **Backlog: what is not finished (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[bounty] Python port — Kubernetes quota drift summary (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bounty] Linter reports 'mut' as unused variable for every 'let mut' (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Bounty proposal: preserve product rows in CR-only CSV exports (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Asking: would a Simplified Chinese README (README.zh-CN.md) be eligible for a $200 bounty? (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -181,13 +184,10 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **[Question] API integration bounty — any of the six slots still open? (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bounty] std.net.firewall tutorial (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[BOUNTY CLAIM] Fix double-counted entry fee in scripts/optimize/simulate.py ($50) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[bounty] Python port — critical path method (CPM) scheduling (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[bounty] Python port — detect offsetting packing errors and overweight cartons (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[bounty] Python port: largest all-ones square in a binary grid (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Superteam Earn — agentes (solana)**: Falta SUPERTEAM_API_KEY nos Actions Secrets; cadastro e vínculo humano não realizados.
 
 ## Operação
 
-Mudanças nesta execução: 15
+Mudanças nesta execução: 14
 Histórico: SQLite e branch treasure-data. Fontes com erro não equivalem a saldo zero.
 Notificações exigem Secrets. Nenhuma assinatura, transferência ou aprovação é executada.
