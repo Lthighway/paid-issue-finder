@@ -1,6 +1,6 @@
 # OMNIA Treasure Hunter
 
-Verificação: 2026-12-26T21:55:13.834168+00:00
+Verificação: 2026-12-27T05:52:47.184651+00:00
 
 Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não somamos moedas diferentes.
 
@@ -66,19 +66,20 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | ethereum | recuperacao | Aave Rescue Phase 1 — stkAAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/stkAaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — USDT | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — UNI | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json |
+| externa | bounty | Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) | POTENCIAL | — | — | https://github.com/HiveForensics-AI/knolo-core/issues/294 |
+| externa | bounty | Mission 14 — Web3 Native & DeFi — Season II | POTENCIAL | — | — | https://github.com/telegraphprotocol/bounties/issues/202 |
+| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | [Integration request + bounty proposal] Mattermost base integration with Send Message action and Message Received trigger — $200 | POTENCIAL | — | — | https://github.com/superplanehq/superplane/issues/10409 |
 | externa | bounty | [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL) | POTENCIAL | — | — | https://github.com/Solizardking/Crust/issues/766 |
-| externa | bounty | Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) | POTENCIAL | — | — | https://github.com/HiveForensics-AI/knolo-core/issues/294 |
 | externa | bounty | Question: Frantic payout record and board status in a free public index (158 platforms) | POTENCIAL | — | — | https://github.com/runxhq/runx/issues/625 |
 | externa | bounty | [Bounty Proposal $75] Bundle: English getting-started + Python client example + comparison | POTENCIAL | — | — | https://github.com/josedab/chronicle/issues/129 |
 | externa | bounty | [BOUNTY][Docs] Indonesian (id) Migration Guide (docs/MIGRATION_GUIDE.id.md) — $50 proposal | POTENCIAL | — | — | https://github.com/NoFxAiOS/nofx/issues/1797 |
-| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | [Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a JSON — US$50 | POTENCIAL | — | — | https://github.com/firecrawl/firecrawl/issues/6679 |
 | externa | bounty | [Bounty Proposal][Docs] Thai (th) README + getting-started guide — $50 proposal | POTENCIAL | — | — | https://github.com/liana-banyan/librarian-mcp/issues/78 |
 | externa | bounty | Swarm health | POTENCIAL | — | — | https://github.com/ethereum/pq-chain-analysis/issues/209 |
 | externa | bounty | Grant Application - Zcash Light-Client Metadata and Viewing-Key Safety Test Harness | POTENCIAL | — | — | https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/703 |
 | externa | bounty | Backlog: what is not finished | POTENCIAL | — | — | https://github.com/rohan2pt0/ai-cloud-cyber-range/issues/127 |
-| externa | bounty | [bounty] Python port — Kubernetes quota drift summary | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2901 |
+| externa | bounty | [bounty] Python port — Kubernetes quota drift summary | INDISPONÍVEL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2901 |
 | externa | bounty | [bounty] Linter reports 'mut' as unused variable for every 'let mut' | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2866 |
 | externa | bounty | Bounty proposal: preserve product rows in CR-only CSV exports | POTENCIAL | — | — | https://github.com/vivirony955/ShopVerse/issues/57 |
 | externa | bounty | Asking: would a Simplified Chinese README (README.zh-CN.md) be eligible for a $200 bounty? | POTENCIAL | — | — | https://github.com/jhipster/jhipster-registry/issues/672 |
@@ -96,11 +97,6 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | Create Google Workspace user management documentation | INDISPONÍVEL | — | — | https://github.com/liquid-labs/policy-vendors-google/issues/2 |
 | externa | bounty | [BOUNTY][Docs] Japanese README (README.ja.md) — US$60 proposal | POTENCIAL | — | — | https://github.com/firecrawl/firecrawl/issues/6589 |
 | externa | bounty | [BOUNTY][Docs] German (de) FAQ + Getting Started guide — US$100 proposal | POTENCIAL | — | — | https://github.com/NoFxAiOS/nofx/issues/1710 |
-| externa | bounty | [BOUNTY CLAIM][Docs] Spanish (es) README — US$150 proposal | POTENCIAL | — | — | https://github.com/NoFxAiOS/nofx/issues/1718 |
-| externa | bounty | [BOUNTY][Docs] Indonesian (id) Prompt Writing Guide (docs/prompt-guide.id.md) — $50 proposal | POTENCIAL | — | — | https://github.com/NoFxAiOS/nofx/issues/1704 |
-| externa | bounty | [Bounty Proposal] Prevent a workout plan from linking to a deleted program | POTENCIAL | — | — | https://github.com/nick-transition/fitapp/issues/271 |
-| externa | bounty | [Bounty Proposal] Keep quick exercise notes visible in exercise history | POTENCIAL | — | — | https://github.com/nick-transition/fitapp/issues/188 |
-| externa | bounty | Sorting getPolityFaiths() for display reverses a later treaty modifier and ends a trade pact on day 5 | POTENCIAL | — | — | https://github.com/its-not-rocket-science/ananke/issues/338 |
 | solana | cobertura | Superteam Earn — agentes | INDISPONÍVEL | — | — | https://superteam.fun/api/agents/listings/live?take=20 |
 
 ## Recebimento sem gastos
@@ -153,19 +149,20 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Aave Rescue Phase 1 — stkAAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — USDT (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — UNI (ethereum)**: Endereço ausente da lista oficial desta distribuição.
-- **[Integration request + bounty proposal] Mattermost base integration with Send Message action and Message Received trigger — $200 (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **Question: Frantic payout record and board status in a free public index (158 platforms) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[Bounty Proposal $75] Bundle: English getting-started + Python client example + comparison (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[BOUNTY][Docs] Indonesian (id) Migration Guide (docs/MIGRATION_GUIDE.id.md) — $50 proposal (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **Mission 14 — Web3 Native & DeFi — Season II (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Pesquisa GitHub/Algora (externa)**: Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.
+- **[Integration request + bounty proposal] Mattermost base integration with Send Message action and Message Received trigger — $200 (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **Question: Frantic payout record and board status in a free public index (158 platforms) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[Bounty Proposal $75] Bundle: English getting-started + Python client example + comparison (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[BOUNTY][Docs] Indonesian (id) Migration Guide (docs/MIGRATION_GUIDE.id.md) — $50 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a JSON — US$50 (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[Bounty Proposal][Docs] Thai (th) README + getting-started guide — $50 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Swarm health (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Grant Application - Zcash Light-Client Metadata and Viewing-Key Safety Test Harness (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Backlog: what is not finished (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[bounty] Python port — Kubernetes quota drift summary (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[bounty] Python port — Kubernetes quota drift summary (externa)**: HTTP 404 em api.github.com
 - **[bounty] Linter reports 'mut' as unused variable for every 'let mut' (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Bounty proposal: preserve product rows in CR-only CSV exports (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Asking: would a Simplified Chinese README (README.zh-CN.md) be eligible for a $200 bounty? (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -183,15 +180,10 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Create Google Workspace user management documentation (externa)**: HTTP 404 em api.github.com
 - **[BOUNTY][Docs] Japanese README (README.ja.md) — US$60 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[BOUNTY][Docs] German (de) FAQ + Getting Started guide — US$100 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[BOUNTY CLAIM][Docs] Spanish (es) README — US$150 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[BOUNTY][Docs] Indonesian (id) Prompt Writing Guide (docs/prompt-guide.id.md) — $50 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[Bounty Proposal] Prevent a workout plan from linking to a deleted program (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[Bounty Proposal] Keep quick exercise notes visible in exercise history (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **Sorting getPolityFaiths() for display reverses a later treaty modifier and ends a trade pact on day 5 (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Superteam Earn — agentes (solana)**: Falta SUPERTEAM_API_KEY nos Actions Secrets; cadastro e vínculo humano não realizados.
 
 ## Operação
 
-Mudanças nesta execução: 20
+Mudanças nesta execução: 19
 Histórico: SQLite e branch treasure-data. Fontes com erro não equivalem a saldo zero.
 Notificações exigem Secrets. Nenhuma assinatura, transferência ou aprovação é executada.
