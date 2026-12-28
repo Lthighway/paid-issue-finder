@@ -1,6 +1,6 @@
 # OMNIA Treasure Hunter
 
-Verificação: 2026-12-27T22:22:07.935909+00:00
+Verificação: 2026-12-28T06:44:48.375991+00:00
 
 Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não somamos moedas diferentes.
 
@@ -66,12 +66,13 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | ethereum | recuperacao | Aave Rescue Phase 1 — stkAAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/stkAaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — USDT | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — UNI | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json |
-| externa | bounty | Row 10 claim request for the CI/CD Pipeline Optimizer (Manus) | POTENCIAL | — | — | https://github.com/rafsilva85/skillflow-bounties/issues/7 |
+| externa | bounty | [evidence] Taskmarket on Tempo: one OUSD bounty receipt with three ranked transfers | POTENCIAL | — | — | https://github.com/remtion/payout-skip-index/issues/65 |
+| externa | bounty | Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) | POTENCIAL | — | — | https://github.com/HiveForensics-AI/knolo-core/issues/294 |
 | externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
-| externa | bounty | Bounty baseline after the November 30 Modern ban | POTENCIAL | — | — | https://github.com/chessai/amulet-lines/issues/16 |
+| externa | bounty | Row 10 claim request for the CI/CD Pipeline Optimizer (Manus) | POTENCIAL | — | — | https://github.com/rafsilva85/skillflow-bounties/issues/7 |
+| externa | bounty | Bounty baseline after the November 30 Modern ban | INDISPONÍVEL | — | — | https://github.com/chessai/amulet-lines/issues/16 |
 | externa | bounty | [bounty] Python port — rolling attendance alerts with excused sessions | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/3128 |
 | externa | bounty | [CONTEST][Finch] AI Labor Market Experiment — 공식 태스크 2개 제출 한도 도달(300/300·75/75), 지급 0/50·0/25, 공개 태스크 합계 5,908 USDC vs 표기 $8,888+ (2026-12-27) | POTENCIAL | — | — | https://github.com/remtion/payout-skip-index/issues/36 |
-| externa | bounty | Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) | POTENCIAL | — | — | https://github.com/HiveForensics-AI/knolo-core/issues/294 |
 | externa | bounty | Mission 14 — Web3 Native & DeFi — Season II | POTENCIAL | — | — | https://github.com/telegraphprotocol/bounties/issues/202 |
 | externa | bounty | [Integration request + bounty proposal] Mattermost base integration with Send Message action and Message Received trigger — $200 | POTENCIAL | — | — | https://github.com/superplanehq/superplane/issues/10409 |
 | externa | bounty | [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL) | POTENCIAL | — | — | https://github.com/Solizardking/Crust/issues/766 |
@@ -96,7 +97,6 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | [bug bounty] pkg/DEBIAN.md example omits .tgz from mkdebsource.sh argument and has tarsnap_Z.Y.Z .dsc typo | POTENCIAL | — | — | https://github.com/Tarsnap/tarsnap/issues/1084 |
 | externa | bounty | LLM Provider Abstraction Layer $600 | POTENCIAL | — | — | https://github.com/Spectral-Finance/lux/issues/99 |
 | externa | bounty | Cargo Package Management Integration $300 | POTENCIAL | — | — | https://github.com/Spectral-Finance/lux/issues/100 |
-| externa | bounty | [Listing] Base Intel x402 API | POTENCIAL | — | — | https://github.com/X402blockchains/x402-registry/issues/125 |
 | solana | cobertura | Superteam Earn — agentes | INDISPONÍVEL | — | — | https://superteam.fun/api/agents/listings/live?take=20 |
 
 ## Recebimento sem gastos
@@ -149,12 +149,13 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Aave Rescue Phase 1 — stkAAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — USDT (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — UNI (ethereum)**: Endereço ausente da lista oficial desta distribuição.
-- **Row 10 claim request for the CI/CD Pipeline Optimizer (Manus) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[evidence] Taskmarket on Tempo: one OUSD bounty receipt with three ranked transfers (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Pesquisa GitHub/Algora (externa)**: Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.
-- **Bounty baseline after the November 30 Modern ban (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **Row 10 claim request for the CI/CD Pipeline Optimizer (Manus) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **Bounty baseline after the November 30 Modern ban (externa)**: HTTP 404 em api.github.com
 - **[bounty] Python port — rolling attendance alerts with excused sessions (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[CONTEST][Finch] AI Labor Market Experiment — 공식 태스크 2개 제출 한도 도달(300/300·75/75), 지급 0/50·0/25, 공개 태스크 합계 5,908 USDC vs 표기 $8,888+ (2026-12-27) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Mission 14 — Web3 Native & DeFi — Season II (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[Integration request + bounty proposal] Mattermost base integration with Send Message action and Message Received trigger — $200 (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -179,11 +180,10 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **[bug bounty] pkg/DEBIAN.md example omits .tgz from mkdebsource.sh argument and has tarsnap_Z.Y.Z .dsc typo (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **LLM Provider Abstraction Layer $600 (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Cargo Package Management Integration $300 (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[Listing] Base Intel x402 API (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Superteam Earn — agentes (solana)**: Falta SUPERTEAM_API_KEY nos Actions Secrets; cadastro e vínculo humano não realizados.
 
 ## Operação
 
-Mudanças nesta execução: 19
+Mudanças nesta execução: 15
 Histórico: SQLite e branch treasure-data. Fontes com erro não equivalem a saldo zero.
 Notificações exigem Secrets. Nenhuma assinatura, transferência ou aprovação é executada.
