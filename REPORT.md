@@ -1,6 +1,6 @@
 # OMNIA Treasure Hunter
 
-Verificação: 2026-12-28T06:44:48.375991+00:00
+Verificação: 2026-12-28T22:33:01.927633+00:00
 
 Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não somamos moedas diferentes.
 
@@ -59,16 +59,16 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | base | campanha | Supply to Steakhouse High Yield USDC Edition V2 vault on Morpho from Coinbase | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | ethereum | campanha | Supply RLUSD to the Aave V4 RLUSD Yield Spoke | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | base | campanha | Supply USDC on USDe/USDC 91.5% | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
-| ethereum | campanha | Deposit SPK in Spark | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | ethereum | campanha | Provide liquidity to Curve PYUSD-crvUSD | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | multirrede | cobertura | Catálogo Merkl | CONFIRMADO | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | ethereum | recuperacao | Aave Rescue Phase 1 — AAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/aaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — stkAAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/stkAaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — USDT | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — UNI | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json |
+| externa | bounty | [Bounty Proposal] Read exercise cues for a whole workout in one list_sessions call | POTENCIAL | — | — | https://github.com/nick-transition/fitapp/issues/342 |
+| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | [evidence] Taskmarket on Tempo: one OUSD bounty receipt with three ranked transfers | POTENCIAL | — | — | https://github.com/remtion/payout-skip-index/issues/65 |
 | externa | bounty | Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) | POTENCIAL | — | — | https://github.com/HiveForensics-AI/knolo-core/issues/294 |
-| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | Row 10 claim request for the CI/CD Pipeline Optimizer (Manus) | POTENCIAL | — | — | https://github.com/rafsilva85/skillflow-bounties/issues/7 |
 | externa | bounty | Bounty baseline after the November 30 Modern ban | INDISPONÍVEL | — | — | https://github.com/chessai/amulet-lines/issues/16 |
 | externa | bounty | [bounty] Python port — rolling attendance alerts with excused sessions | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/3128 |
@@ -84,10 +84,10 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | Swarm health | INDISPONÍVEL | — | — | https://github.com/ethereum/pq-chain-analysis/issues/209 |
 | externa | bounty | Grant Application - Zcash Light-Client Metadata and Viewing-Key Safety Test Harness | POTENCIAL | — | — | https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/703 |
 | externa | bounty | Backlog: what is not finished | POTENCIAL | — | — | https://github.com/rohan2pt0/ai-cloud-cyber-range/issues/127 |
-| externa | bounty | [bounty] Python port — Kubernetes quota drift summary | INDISPONÍVEL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2901 |
+| externa | bounty | [bounty] Python port — Kubernetes quota drift summary | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2901 |
 | externa | bounty | [bounty] Linter reports 'mut' as unused variable for every 'let mut' | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2866 |
 | externa | bounty | Bounty proposal: preserve product rows in CR-only CSV exports | POTENCIAL | — | — | https://github.com/vivirony955/ShopVerse/issues/57 |
-| externa | bounty | Asking: would a Simplified Chinese README (README.zh-CN.md) be eligible for a $200 bounty? | POTENCIAL | — | — | https://github.com/jhipster/jhipster-registry/issues/672 |
+| externa | bounty | Asking: would a Simplified Chinese README (README.zh-CN.md) be eligible for a $200 bounty? | NÃO ELEGÍVEL | — | — | https://github.com/jhipster/jhipster-registry/issues/672 |
 | externa | bounty | Add PDFFields JWT Decoder to JSON Web Token section | NÃO ELEGÍVEL | — | — | https://github.com/vavkamil/awesome-bugbounty-tools/issues/196 |
 | externa | bounty | [BOUNTY][Corpus] Simplified Chinese translation preload (preload/README.zh-CN.md) — $50 proposal | POTENCIAL | — | — | https://github.com/liana-banyan/librarian-mcp/issues/59 |
 | externa | bounty | [Bounty Proposal] README y guía rápida en español para FitApp | POTENCIAL | — | — | https://github.com/nick-transition/fitapp/issues/286 |
@@ -96,7 +96,6 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | [bug bounty] make dist nests pkg/ as pkg/pkg/ because EXTRA_DIST entry has a trailing slash | POTENCIAL | — | — | https://github.com/Tarsnap/tarsnap/issues/1081 |
 | externa | bounty | [bug bounty] pkg/DEBIAN.md example omits .tgz from mkdebsource.sh argument and has tarsnap_Z.Y.Z .dsc typo | POTENCIAL | — | — | https://github.com/Tarsnap/tarsnap/issues/1084 |
 | externa | bounty | LLM Provider Abstraction Layer $600 | POTENCIAL | — | — | https://github.com/Spectral-Finance/lux/issues/99 |
-| externa | bounty | Cargo Package Management Integration $300 | POTENCIAL | — | — | https://github.com/Spectral-Finance/lux/issues/100 |
 | solana | cobertura | Superteam Earn — agentes | INDISPONÍVEL | — | — | https://superteam.fun/api/agents/listings/live?take=20 |
 
 ## Recebimento sem gastos
@@ -143,15 +142,15 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Supply to Steakhouse High Yield USDC Edition V2 vault on Morpho from Coinbase (base)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Supply RLUSD to the Aave V4 RLUSD Yield Spoke (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Supply USDC on USDe/USDC 91.5% (base)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
-- **Deposit SPK in Spark (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Provide liquidity to Curve PYUSD-crvUSD (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Aave Rescue Phase 1 — AAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — stkAAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — USDT (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — UNI (ethereum)**: Endereço ausente da lista oficial desta distribuição.
-- **[evidence] Taskmarket on Tempo: one OUSD bounty receipt with three ranked transfers (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[Bounty Proposal] Read exercise cues for a whole workout in one list_sessions call (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Pesquisa GitHub/Algora (externa)**: Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.
+- **[evidence] Taskmarket on Tempo: one OUSD bounty receipt with three ranked transfers (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Row 10 claim request for the CI/CD Pipeline Optimizer (Manus) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Bounty baseline after the November 30 Modern ban (externa)**: HTTP 404 em api.github.com
 - **[bounty] Python port — rolling attendance alerts with excused sessions (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -167,10 +166,10 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Swarm health (externa)**: Bounty não reconfirmada no texto atual ou repositório arquivado.
 - **Grant Application - Zcash Light-Client Metadata and Viewing-Key Safety Test Harness (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Backlog: what is not finished (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[bounty] Python port — Kubernetes quota drift summary (externa)**: HTTP 404 em api.github.com
+- **[bounty] Python port — Kubernetes quota drift summary (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bounty] Linter reports 'mut' as unused variable for every 'let mut' (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Bounty proposal: preserve product rows in CR-only CSV exports (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **Asking: would a Simplified Chinese README (README.zh-CN.md) be eligible for a $200 bounty? (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **Asking: would a Simplified Chinese README (README.zh-CN.md) be eligible for a $200 bounty? (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
 - **Add PDFFields JWT Decoder to JSON Web Token section (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
 - **[BOUNTY][Corpus] Simplified Chinese translation preload (preload/README.zh-CN.md) — $50 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[Bounty Proposal] README y guía rápida en español para FitApp (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -179,11 +178,10 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **[bug bounty] make dist nests pkg/ as pkg/pkg/ because EXTRA_DIST entry has a trailing slash (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bug bounty] pkg/DEBIAN.md example omits .tgz from mkdebsource.sh argument and has tarsnap_Z.Y.Z .dsc typo (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **LLM Provider Abstraction Layer $600 (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **Cargo Package Management Integration $300 (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Superteam Earn — agentes (solana)**: Falta SUPERTEAM_API_KEY nos Actions Secrets; cadastro e vínculo humano não realizados.
 
 ## Operação
 
-Mudanças nesta execução: 15
+Mudanças nesta execução: 18
 Histórico: SQLite e branch treasure-data. Fontes com erro não equivalem a saldo zero.
 Notificações exigem Secrets. Nenhuma assinatura, transferência ou aprovação é executada.
