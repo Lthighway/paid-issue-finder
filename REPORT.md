@@ -1,6 +1,6 @@
 # OMNIA Treasure Hunter
 
-Verificação: 2026-12-28T22:33:01.927633+00:00
+Verificação: 2026-12-29T07:25:33.640375+00:00
 
 Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não somamos moedas diferentes.
 
@@ -8,8 +8,8 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 
 | Rede | Categoria | Resultado | Status | Quantidade | Ativo | Fonte |
 |---|---|---|---|---|---|---|
-| bitcoin | saldo | Saldo BTC confirmado | CONFIRMADO | 0 | BTC | https://mempool.space/api/address/bc1qvtuhezyjkvrwgxcsvhrnc2k7r8vzr3mewus6mk |
-| bitcoin | historico | Transações BTC | CONFIRMADO | — | — | https://mempool.space/api/address/bc1qvtuhezyjkvrwgxcsvhrnc2k7r8vzr3mewus6mk/txs |
+| bitcoin | saldo | Saldo BTC | INDISPONÍVEL | — | — | https://mempool.space/api/address/bc1qvtuhezyjkvrwgxcsvhrnc2k7r8vzr3mewus6mk |
+| bitcoin | historico | Histórico BTC | INDISPONÍVEL | — | — | — |
 | ethereum | saldo | Saldo nativo | CONFIRMADO | 0 | ETH | https://ethereum-rpc.publicnode.com |
 | ethereum | historico | Consulta historico | INDISPONÍVEL | — | — | https://eth.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/transactions |
 | ethereum | token | Consulta token | INDISPONÍVEL | — | — | https://eth.blockscout.com/api/v2/addresses/0xB70401fC0F2922e10728bD70856C8E68e1CcC27c/tokens |
@@ -59,14 +59,16 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | base | campanha | Supply to Steakhouse High Yield USDC Edition V2 vault on Morpho from Coinbase | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | ethereum | campanha | Supply RLUSD to the Aave V4 RLUSD Yield Spoke | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | base | campanha | Supply USDC on USDe/USDC 91.5% | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
-| ethereum | campanha | Provide liquidity to Curve PYUSD-crvUSD | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
+| ethereum | campanha | Deposit SPK in Spark | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | multirrede | cobertura | Catálogo Merkl | CONFIRMADO | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | ethereum | recuperacao | Aave Rescue Phase 1 — AAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/aaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — stkAAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/stkAaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — USDT | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — UNI | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json |
-| externa | bounty | [Bounty Proposal] Read exercise cues for a whole workout in one list_sessions call | POTENCIAL | — | — | https://github.com/nick-transition/fitapp/issues/342 |
+| externa | bounty | [bounty] Refining the ODE grid erases all 256 units of constant drift in just one state component | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/3331 |
+| externa | bounty | New in-scope 2026-12-29: 2 program(s) added targets | POTENCIAL | — | — | https://github.com/amirmomeni177/bounty-watch/issues/184 |
 | externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
+| externa | bounty | [Bounty Proposal] Read exercise cues for a whole workout in one list_sessions call | POTENCIAL | — | — | https://github.com/nick-transition/fitapp/issues/342 |
 | externa | bounty | [evidence] Taskmarket on Tempo: one OUSD bounty receipt with three ranked transfers | POTENCIAL | — | — | https://github.com/remtion/payout-skip-index/issues/65 |
 | externa | bounty | Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) | POTENCIAL | — | — | https://github.com/HiveForensics-AI/knolo-core/issues/294 |
 | externa | bounty | Row 10 claim request for the CI/CD Pipeline Optimizer (Manus) | POTENCIAL | — | — | https://github.com/rafsilva85/skillflow-bounties/issues/7 |
@@ -95,7 +97,6 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | [bug bounty] tests/07-selecting-files.sh records sort exit status instead of tarsnap status in check_ie/check_nT | POTENCIAL | — | — | https://github.com/Tarsnap/tarsnap/issues/1082 |
 | externa | bounty | [bug bounty] make dist nests pkg/ as pkg/pkg/ because EXTRA_DIST entry has a trailing slash | POTENCIAL | — | — | https://github.com/Tarsnap/tarsnap/issues/1081 |
 | externa | bounty | [bug bounty] pkg/DEBIAN.md example omits .tgz from mkdebsource.sh argument and has tarsnap_Z.Y.Z .dsc typo | POTENCIAL | — | — | https://github.com/Tarsnap/tarsnap/issues/1084 |
-| externa | bounty | LLM Provider Abstraction Layer $600 | POTENCIAL | — | — | https://github.com/Spectral-Finance/lux/issues/99 |
 | solana | cobertura | Superteam Earn — agentes | INDISPONÍVEL | — | — | https://superteam.fun/api/agents/listings/live?take=20 |
 
 ## Recebimento sem gastos
@@ -104,7 +105,8 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 
 ## Evidências e limitações
 
-- **Transações BTC (bitcoin)**: Últimas 25 transações; Ordinals/Runes não indexados.
+- **Saldo BTC (bitcoin)**: Timeout/rede indisponível
+- **Histórico BTC (bitcoin)**: Timeout/rede indisponível
 - **Consulta historico (ethereum)**: HTTP 403 em eth.blockscout.com
 - **Consulta token (ethereum)**: HTTP 403 em eth.blockscout.com
 - **Merkl: consulta por endereço (ethereum)**: Consulta bem-sucedida; lista vazia não exclui outros programas.
@@ -142,13 +144,15 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Supply to Steakhouse High Yield USDC Edition V2 vault on Morpho from Coinbase (base)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Supply RLUSD to the Aave V4 RLUSD Yield Spoke (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Supply USDC on USDe/USDC 91.5% (base)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
-- **Provide liquidity to Curve PYUSD-crvUSD (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
+- **Deposit SPK in Spark (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Aave Rescue Phase 1 — AAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — stkAAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — USDT (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — UNI (ethereum)**: Endereço ausente da lista oficial desta distribuição.
-- **[Bounty Proposal] Read exercise cues for a whole workout in one list_sessions call (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[bounty] Refining the ODE grid erases all 256 units of constant drift in just one state component (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **New in-scope 2026-12-29: 2 program(s) added targets (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Pesquisa GitHub/Algora (externa)**: Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.
+- **[Bounty Proposal] Read exercise cues for a whole workout in one list_sessions call (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[evidence] Taskmarket on Tempo: one OUSD bounty receipt with three ranked transfers (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Row 10 claim request for the CI/CD Pipeline Optimizer (Manus) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -177,7 +181,6 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **[bug bounty] tests/07-selecting-files.sh records sort exit status instead of tarsnap status in check_ie/check_nT (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bug bounty] make dist nests pkg/ as pkg/pkg/ because EXTRA_DIST entry has a trailing slash (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bug bounty] pkg/DEBIAN.md example omits .tgz from mkdebsource.sh argument and has tarsnap_Z.Y.Z .dsc typo (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **LLM Provider Abstraction Layer $600 (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Superteam Earn — agentes (solana)**: Falta SUPERTEAM_API_KEY nos Actions Secrets; cadastro e vínculo humano não realizados.
 
 ## Operação
