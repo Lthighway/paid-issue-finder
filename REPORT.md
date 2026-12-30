@@ -1,6 +1,6 @@
 # OMNIA Treasure Hunter
 
-Verificação: 2026-12-30T06:36:50.652772+00:00
+Verificação: 2026-12-30T19:38:46.742213+00:00
 
 Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não somamos moedas diferentes.
 
@@ -66,8 +66,11 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | ethereum | recuperacao | Aave Rescue Phase 1 — stkAAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/stkAaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — USDT | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — UNI | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json |
-| externa | bounty | [BOUNTY][Docs] Simplified Chinese (zh-CN) PHP + .NET SDK READMEs — US$80 proposal | POTENCIAL | — | — | https://github.com/firecrawl/firecrawl/issues/6731 |
+| externa | bounty | Open Bug Bounty: $0.01 USDC Per Verified Reproducible Bug (Base Mainnet) | POTENCIAL | — | — | https://github.com/Pinchloaf/compute-on-demand-mainnet/issues/9 |
+| externa | bounty | [Bounty Proposal $100] Java SDK: runnable examples for scrape, crawl, map, search, and batch scrape (apps/java-sdk/examples) | POTENCIAL | — | — | https://github.com/firecrawl/firecrawl/issues/6817 |
+| externa | bounty | [Bounty Proposal $50] Go SDK: crawl/batch/monitor auto-pagination has no bounds and loops forever on a repeating next cursor | POTENCIAL | — | — | https://github.com/firecrawl/firecrawl/issues/6816 |
 | externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
+| externa | bounty | [BOUNTY][Docs] Simplified Chinese (zh-CN) PHP + .NET SDK READMEs — US$80 proposal | POTENCIAL | — | — | https://github.com/firecrawl/firecrawl/issues/6731 |
 | externa | bounty | [bounty] Refining the ODE grid erases all 256 units of constant drift in just one state component | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/3331 |
 | externa | bounty | New in-scope 2026-12-29: 2 program(s) added targets | POTENCIAL | — | — | https://github.com/amirmomeni177/bounty-watch/issues/184 |
 | externa | bounty | [Bounty Proposal] Read exercise cues for a whole workout in one list_sessions call | POTENCIAL | — | — | https://github.com/nick-transition/fitapp/issues/342 |
@@ -83,20 +86,19 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | Question: Frantic payout record and board status in a free public index (158 platforms) | POTENCIAL | — | — | https://github.com/runxhq/runx/issues/625 |
 | externa | bounty | [Bounty Proposal $75] Bundle: English getting-started + Python client example + comparison | POTENCIAL | — | — | https://github.com/josedab/chronicle/issues/129 |
 | externa | bounty | [BOUNTY][Docs] Indonesian (id) Migration Guide (docs/MIGRATION_GUIDE.id.md) — $50 proposal | POTENCIAL | — | — | https://github.com/NoFxAiOS/nofx/issues/1797 |
-| externa | bounty | [Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a JSON — US$50 | POTENCIAL | — | — | https://github.com/firecrawl/firecrawl/issues/6679 |
+| externa | bounty | [Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a JSON — US$50 | INDISPONÍVEL | — | — | https://github.com/firecrawl/firecrawl/issues/6679 |
 | externa | bounty | [Bounty Proposal][Docs] Thai (th) README + getting-started guide — $50 proposal | POTENCIAL | — | — | https://github.com/liana-banyan/librarian-mcp/issues/78 |
 | externa | bounty | Swarm health | INDISPONÍVEL | — | — | https://github.com/ethereum/pq-chain-analysis/issues/209 |
 | externa | bounty | Grant Application - Zcash Light-Client Metadata and Viewing-Key Safety Test Harness | POTENCIAL | — | — | https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/703 |
 | externa | bounty | Backlog: what is not finished | POTENCIAL | — | — | https://github.com/rohan2pt0/ai-cloud-cyber-range/issues/127 |
 | externa | bounty | [bounty] Python port — Kubernetes quota drift summary | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2901 |
-| externa | bounty | [bounty] Linter reports 'mut' as unused variable for every 'let mut' | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2866 |
+| externa | bounty | [bounty] Linter reports 'mut' as unused variable for every 'let mut' | INDISPONÍVEL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2866 |
 | externa | bounty | Bounty proposal: preserve product rows in CR-only CSV exports | POTENCIAL | — | — | https://github.com/vivirony955/ShopVerse/issues/57 |
 | externa | bounty | Asking: would a Simplified Chinese README (README.zh-CN.md) be eligible for a $200 bounty? | NÃO ELEGÍVEL | — | — | https://github.com/jhipster/jhipster-registry/issues/672 |
 | externa | bounty | Add PDFFields JWT Decoder to JSON Web Token section | NÃO ELEGÍVEL | — | — | https://github.com/vavkamil/awesome-bugbounty-tools/issues/196 |
 | externa | bounty | [BOUNTY][Corpus] Simplified Chinese translation preload (preload/README.zh-CN.md) — $50 proposal | POTENCIAL | — | — | https://github.com/liana-banyan/librarian-mcp/issues/59 |
-| externa | bounty | [Bounty Proposal] README y guía rápida en español para FitApp | POTENCIAL | — | — | https://github.com/nick-transition/fitapp/issues/286 |
+| externa | bounty | [Bounty Proposal] README y guía rápida en español para FitApp | INDISPONÍVEL | — | — | https://github.com/nick-transition/fitapp/issues/286 |
 | externa | bounty | [Bounty Proposal][Docs] Simplified Chinese standalone + data guides — $50 proposal | POTENCIAL | — | — | https://github.com/sybil-solutions/local-ai-registry/issues/792 |
-| externa | bounty | [bug bounty] tests/07-selecting-files.sh records sort exit status instead of tarsnap status in check_ie/check_nT | POTENCIAL | — | — | https://github.com/Tarsnap/tarsnap/issues/1082 |
 | solana | cobertura | Superteam Earn — agentes | INDISPONÍVEL | — | — | https://superteam.fun/api/agents/listings/live?take=20 |
 
 ## Recebimento sem gastos
@@ -149,8 +151,11 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Aave Rescue Phase 1 — stkAAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — USDT (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — UNI (ethereum)**: Endereço ausente da lista oficial desta distribuição.
-- **[BOUNTY][Docs] Simplified Chinese (zh-CN) PHP + .NET SDK READMEs — US$80 proposal (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **Open Bug Bounty: $0.01 USDC Per Verified Reproducible Bug (Base Mainnet) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[Bounty Proposal $100] Java SDK: runnable examples for scrape, crawl, map, search, and batch scrape (apps/java-sdk/examples) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[Bounty Proposal $50] Go SDK: crawl/batch/monitor auto-pagination has no bounds and loops forever on a repeating next cursor (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Pesquisa GitHub/Algora (externa)**: Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.
+- **[BOUNTY][Docs] Simplified Chinese (zh-CN) PHP + .NET SDK READMEs — US$80 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bounty] Refining the ODE grid erases all 256 units of constant drift in just one state component (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **New in-scope 2026-12-29: 2 program(s) added targets (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[Bounty Proposal] Read exercise cues for a whole workout in one list_sessions call (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -166,24 +171,23 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Question: Frantic payout record and board status in a free public index (158 platforms) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[Bounty Proposal $75] Bundle: English getting-started + Python client example + comparison (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[BOUNTY][Docs] Indonesian (id) Migration Guide (docs/MIGRATION_GUIDE.id.md) — $50 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a JSON — US$50 (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a JSON — US$50 (externa)**: HTTP 404 em api.github.com
 - **[Bounty Proposal][Docs] Thai (th) README + getting-started guide — $50 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Swarm health (externa)**: Bounty não reconfirmada no texto atual ou repositório arquivado.
 - **Grant Application - Zcash Light-Client Metadata and Viewing-Key Safety Test Harness (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Backlog: what is not finished (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bounty] Python port — Kubernetes quota drift summary (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[bounty] Linter reports 'mut' as unused variable for every 'let mut' (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[bounty] Linter reports 'mut' as unused variable for every 'let mut' (externa)**: HTTP 404 em api.github.com
 - **Bounty proposal: preserve product rows in CR-only CSV exports (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Asking: would a Simplified Chinese README (README.zh-CN.md) be eligible for a $200 bounty? (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
 - **Add PDFFields JWT Decoder to JSON Web Token section (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
 - **[BOUNTY][Corpus] Simplified Chinese translation preload (preload/README.zh-CN.md) — $50 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[Bounty Proposal] README y guía rápida en español para FitApp (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[Bounty Proposal] README y guía rápida en español para FitApp (externa)**: HTTP 404 em api.github.com
 - **[Bounty Proposal][Docs] Simplified Chinese standalone + data guides — $50 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[bug bounty] tests/07-selecting-files.sh records sort exit status instead of tarsnap status in check_ie/check_nT (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Superteam Earn — agentes (solana)**: Falta SUPERTEAM_API_KEY nos Actions Secrets; cadastro e vínculo humano não realizados.
 
 ## Operação
 
-Mudanças nesta execução: 13
+Mudanças nesta execução: 20
 Histórico: SQLite e branch treasure-data. Fontes com erro não equivalem a saldo zero.
 Notificações exigem Secrets. Nenhuma assinatura, transferência ou aprovação é executada.
