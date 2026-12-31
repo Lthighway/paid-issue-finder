@@ -1,6 +1,6 @@
 # OMNIA Treasure Hunter
 
-Verificação: 2026-12-30T19:38:46.742213+00:00
+Verificação: 2026-12-31T06:30:53.456986+00:00
 
 Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não somamos moedas diferentes.
 
@@ -60,16 +60,16 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | ethereum | campanha | Supply RLUSD to the Aave V4 RLUSD Yield Spoke | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | base | campanha | Supply USDC on USDe/USDC 91.5% | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | ethereum | campanha | Deposit SPK in Spark | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
-| ethereum | campanha | Provide liquidity to Curve PYUSD-crvUSD | POTENCIAL | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | multirrede | cobertura | Catálogo Merkl | CONFIRMADO | — | — | https://api.merkl.xyz/v4/opportunities?items=20&page=0 |
 | ethereum | recuperacao | Aave Rescue Phase 1 — AAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/aaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — stkAAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/stkAaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — USDT | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — UNI | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json |
 | externa | bounty | Open Bug Bounty: $0.01 USDC Per Verified Reproducible Bug (Base Mainnet) | POTENCIAL | — | — | https://github.com/Pinchloaf/compute-on-demand-mainnet/issues/9 |
+| externa | bounty | [Due for payment 2027-01-04] [$250] Expense - Edit split when confirming delete expense of a split per diem expense | POTENCIAL | — | — | https://github.com/Expensify/App/issues/103802 |
+| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | [Bounty Proposal $100] Java SDK: runnable examples for scrape, crawl, map, search, and batch scrape (apps/java-sdk/examples) | POTENCIAL | — | — | https://github.com/firecrawl/firecrawl/issues/6817 |
 | externa | bounty | [Bounty Proposal $50] Go SDK: crawl/batch/monitor auto-pagination has no bounds and loops forever on a repeating next cursor | POTENCIAL | — | — | https://github.com/firecrawl/firecrawl/issues/6816 |
-| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | [BOUNTY][Docs] Simplified Chinese (zh-CN) PHP + .NET SDK READMEs — US$80 proposal | POTENCIAL | — | — | https://github.com/firecrawl/firecrawl/issues/6731 |
 | externa | bounty | [bounty] Refining the ODE grid erases all 256 units of constant drift in just one state component | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/3331 |
 | externa | bounty | New in-scope 2026-12-29: 2 program(s) added targets | POTENCIAL | — | — | https://github.com/amirmomeni177/bounty-watch/issues/184 |
@@ -96,9 +96,6 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | Bounty proposal: preserve product rows in CR-only CSV exports | POTENCIAL | — | — | https://github.com/vivirony955/ShopVerse/issues/57 |
 | externa | bounty | Asking: would a Simplified Chinese README (README.zh-CN.md) be eligible for a $200 bounty? | NÃO ELEGÍVEL | — | — | https://github.com/jhipster/jhipster-registry/issues/672 |
 | externa | bounty | Add PDFFields JWT Decoder to JSON Web Token section | NÃO ELEGÍVEL | — | — | https://github.com/vavkamil/awesome-bugbounty-tools/issues/196 |
-| externa | bounty | [BOUNTY][Corpus] Simplified Chinese translation preload (preload/README.zh-CN.md) — $50 proposal | POTENCIAL | — | — | https://github.com/liana-banyan/librarian-mcp/issues/59 |
-| externa | bounty | [Bounty Proposal] README y guía rápida en español para FitApp | INDISPONÍVEL | — | — | https://github.com/nick-transition/fitapp/issues/286 |
-| externa | bounty | [Bounty Proposal][Docs] Simplified Chinese standalone + data guides — $50 proposal | POTENCIAL | — | — | https://github.com/sybil-solutions/local-ai-registry/issues/792 |
 | solana | cobertura | Superteam Earn — agentes | INDISPONÍVEL | — | — | https://superteam.fun/api/agents/listings/live?take=20 |
 
 ## Recebimento sem gastos
@@ -146,15 +143,15 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Supply RLUSD to the Aave V4 RLUSD Yield Spoke (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Supply USDC on USDe/USDC 91.5% (base)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Deposit SPK in Spark (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
-- **Provide liquidity to Curve PYUSD-crvUSD (ethereum)**: Programa público, sem elegibilidade pessoal demonstrada. activity_end encerra accrual, não necessariamente claims. APR/TVL não são recompensa pessoal.
 - **Aave Rescue Phase 1 — AAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — stkAAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — USDT (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — UNI (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Open Bug Bounty: $0.01 USDC Per Verified Reproducible Bug (Base Mainnet) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[Bounty Proposal $100] Java SDK: runnable examples for scrape, crawl, map, search, and batch scrape (apps/java-sdk/examples) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[Bounty Proposal $50] Go SDK: crawl/batch/monitor auto-pagination has no bounds and loops forever on a repeating next cursor (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[Due for payment 2027-01-04] [$250] Expense - Edit split when confirming delete expense of a split per diem expense (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Pesquisa GitHub/Algora (externa)**: Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.
+- **[Bounty Proposal $100] Java SDK: runnable examples for scrape, crawl, map, search, and batch scrape (apps/java-sdk/examples) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[Bounty Proposal $50] Go SDK: crawl/batch/monitor auto-pagination has no bounds and loops forever on a repeating next cursor (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[BOUNTY][Docs] Simplified Chinese (zh-CN) PHP + .NET SDK READMEs — US$80 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[bounty] Refining the ODE grid erases all 256 units of constant drift in just one state component (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **New in-scope 2026-12-29: 2 program(s) added targets (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -181,13 +178,10 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Bounty proposal: preserve product rows in CR-only CSV exports (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Asking: would a Simplified Chinese README (README.zh-CN.md) be eligible for a $200 bounty? (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
 - **Add PDFFields JWT Decoder to JSON Web Token section (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
-- **[BOUNTY][Corpus] Simplified Chinese translation preload (preload/README.zh-CN.md) — $50 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[Bounty Proposal] README y guía rápida en español para FitApp (externa)**: HTTP 404 em api.github.com
-- **[Bounty Proposal][Docs] Simplified Chinese standalone + data guides — $50 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Superteam Earn — agentes (solana)**: Falta SUPERTEAM_API_KEY nos Actions Secrets; cadastro e vínculo humano não realizados.
 
 ## Operação
 
-Mudanças nesta execução: 20
+Mudanças nesta execução: 11
 Histórico: SQLite e branch treasure-data. Fontes com erro não equivalem a saldo zero.
 Notificações exigem Secrets. Nenhuma assinatura, transferência ou aprovação é executada.
