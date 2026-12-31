@@ -1,6 +1,6 @@
 # OMNIA Treasure Hunter
 
-Verificação: 2026-12-31T06:30:53.456986+00:00
+Verificação: 2026-12-31T19:56:37.083587+00:00
 
 Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não somamos moedas diferentes.
 
@@ -65,9 +65,10 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | ethereum | recuperacao | Aave Rescue Phase 1 — stkAAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/stkAaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — USDT | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — UNI | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json |
+| externa | bounty | [BOUNTY CLAIM] Proposal: Persian (Farsi) translation of main documentation and FAQ | POTENCIAL | — | — | https://github.com/NoFxAiOS/nofx/issues/1821 |
+| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | Open Bug Bounty: $0.01 USDC Per Verified Reproducible Bug (Base Mainnet) | POTENCIAL | — | — | https://github.com/Pinchloaf/compute-on-demand-mainnet/issues/9 |
 | externa | bounty | [Due for payment 2027-01-04] [$250] Expense - Edit split when confirming delete expense of a split per diem expense | POTENCIAL | — | — | https://github.com/Expensify/App/issues/103802 |
-| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | [Bounty Proposal $100] Java SDK: runnable examples for scrape, crawl, map, search, and batch scrape (apps/java-sdk/examples) | POTENCIAL | — | — | https://github.com/firecrawl/firecrawl/issues/6817 |
 | externa | bounty | [Bounty Proposal $50] Go SDK: crawl/batch/monitor auto-pagination has no bounds and loops forever on a repeating next cursor | POTENCIAL | — | — | https://github.com/firecrawl/firecrawl/issues/6816 |
 | externa | bounty | [BOUNTY][Docs] Simplified Chinese (zh-CN) PHP + .NET SDK READMEs — US$80 proposal | POTENCIAL | — | — | https://github.com/firecrawl/firecrawl/issues/6731 |
@@ -85,7 +86,7 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL) | POTENCIAL | — | — | https://github.com/Solizardking/Crust/issues/766 |
 | externa | bounty | Question: Frantic payout record and board status in a free public index (158 platforms) | POTENCIAL | — | — | https://github.com/runxhq/runx/issues/625 |
 | externa | bounty | [Bounty Proposal $75] Bundle: English getting-started + Python client example + comparison | POTENCIAL | — | — | https://github.com/josedab/chronicle/issues/129 |
-| externa | bounty | [BOUNTY][Docs] Indonesian (id) Migration Guide (docs/MIGRATION_GUIDE.id.md) — $50 proposal | POTENCIAL | — | — | https://github.com/NoFxAiOS/nofx/issues/1797 |
+| externa | bounty | [BOUNTY][Docs] Indonesian (id) Migration Guide (docs/MIGRATION_GUIDE.id.md) — $50 proposal | INDISPONÍVEL | — | — | https://github.com/NoFxAiOS/nofx/issues/1797 |
 | externa | bounty | [Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a JSON — US$50 | INDISPONÍVEL | — | — | https://github.com/firecrawl/firecrawl/issues/6679 |
 | externa | bounty | [Bounty Proposal][Docs] Thai (th) README + getting-started guide — $50 proposal | POTENCIAL | — | — | https://github.com/liana-banyan/librarian-mcp/issues/78 |
 | externa | bounty | Swarm health | INDISPONÍVEL | — | — | https://github.com/ethereum/pq-chain-analysis/issues/209 |
@@ -95,7 +96,6 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | [bounty] Linter reports 'mut' as unused variable for every 'let mut' | INDISPONÍVEL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2866 |
 | externa | bounty | Bounty proposal: preserve product rows in CR-only CSV exports | POTENCIAL | — | — | https://github.com/vivirony955/ShopVerse/issues/57 |
 | externa | bounty | Asking: would a Simplified Chinese README (README.zh-CN.md) be eligible for a $200 bounty? | NÃO ELEGÍVEL | — | — | https://github.com/jhipster/jhipster-registry/issues/672 |
-| externa | bounty | Add PDFFields JWT Decoder to JSON Web Token section | NÃO ELEGÍVEL | — | — | https://github.com/vavkamil/awesome-bugbounty-tools/issues/196 |
 | solana | cobertura | Superteam Earn — agentes | INDISPONÍVEL | — | — | https://superteam.fun/api/agents/listings/live?take=20 |
 
 ## Recebimento sem gastos
@@ -147,9 +147,10 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Aave Rescue Phase 1 — stkAAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — USDT (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — UNI (ethereum)**: Endereço ausente da lista oficial desta distribuição.
-- **Open Bug Bounty: $0.01 USDC Per Verified Reproducible Bug (Base Mainnet) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[Due for payment 2027-01-04] [$250] Expense - Edit split when confirming delete expense of a split per diem expense (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[BOUNTY CLAIM] Proposal: Persian (Farsi) translation of main documentation and FAQ (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Pesquisa GitHub/Algora (externa)**: Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.
+- **Open Bug Bounty: $0.01 USDC Per Verified Reproducible Bug (Base Mainnet) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[Due for payment 2027-01-04] [$250] Expense - Edit split when confirming delete expense of a split per diem expense (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[Bounty Proposal $100] Java SDK: runnable examples for scrape, crawl, map, search, and batch scrape (apps/java-sdk/examples) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[Bounty Proposal $50] Go SDK: crawl/batch/monitor auto-pagination has no bounds and loops forever on a repeating next cursor (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[BOUNTY][Docs] Simplified Chinese (zh-CN) PHP + .NET SDK READMEs — US$80 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -167,7 +168,7 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **[Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Question: Frantic payout record and board status in a free public index (158 platforms) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **[Bounty Proposal $75] Bundle: English getting-started + Python client example + comparison (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[BOUNTY][Docs] Indonesian (id) Migration Guide (docs/MIGRATION_GUIDE.id.md) — $50 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[BOUNTY][Docs] Indonesian (id) Migration Guide (docs/MIGRATION_GUIDE.id.md) — $50 proposal (externa)**: HTTP 404 em api.github.com
 - **[Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a JSON — US$50 (externa)**: HTTP 404 em api.github.com
 - **[Bounty Proposal][Docs] Thai (th) README + getting-started guide — $50 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Swarm health (externa)**: Bounty não reconfirmada no texto atual ou repositório arquivado.
@@ -177,11 +178,10 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **[bounty] Linter reports 'mut' as unused variable for every 'let mut' (externa)**: HTTP 404 em api.github.com
 - **Bounty proposal: preserve product rows in CR-only CSV exports (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Asking: would a Simplified Chinese README (README.zh-CN.md) be eligible for a $200 bounty? (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
-- **Add PDFFields JWT Decoder to JSON Web Token section (externa)**: Issue encerrada na fonte original; não demonstra pagamento ao proprietário.
 - **Superteam Earn — agentes (solana)**: Falta SUPERTEAM_API_KEY nos Actions Secrets; cadastro e vínculo humano não realizados.
 
 ## Operação
 
-Mudanças nesta execução: 11
+Mudanças nesta execução: 19
 Histórico: SQLite e branch treasure-data. Fontes com erro não equivalem a saldo zero.
 Notificações exigem Secrets. Nenhuma assinatura, transferência ou aprovação é executada.
