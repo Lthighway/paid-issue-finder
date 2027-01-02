@@ -1,6 +1,6 @@
 # OMNIA Treasure Hunter
 
-Verificação: 2027-01-01T19:56:42.646768+00:00
+Verificação: 2027-01-02T06:29:04.332226+00:00
 
 Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não somamos moedas diferentes.
 
@@ -38,7 +38,7 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | solana | cobertura | tokens | CONFIRMADO | — | — | https://api.mainnet-beta.solana.com |
 | solana | cobertura | tokens2022 | CONFIRMADO | — | — | https://api.mainnet-beta.solana.com |
 | stellar | token | USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN | POTENCIAL | 0.0000000 | USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN | https://horizon.stellar.org/accounts/GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU |
-| stellar | saldo | XLM | CONFIRMADO | 39.9994991 | XLM | https://horizon.stellar.org/accounts/GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU |
+| stellar | saldo | XLM | CONFIRMADO | 39.9999900 | XLM | https://horizon.stellar.org/accounts/GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU |
 | stellar | historico | Transações XLM | CONFIRMADO | — | — | https://horizon.stellar.org/accounts/GBOVZNBRN3GZJTVFEDFPZMASDGQJFPL4VNFCQNVSFOUX25MG2B2FJIWU/transactions?order=desc&limit=100 |
 | stellar | recompensa | Claimable balance | POTENCIAL | 20.0000000 | XLMWRAPPED:GAUCPLSPBJKOSN7WZK6SDD2BYPQMC3YSWMLX4XXY7S4JPQFLJXEINDUS | https://horizon.stellar.org/claimable_balances/0000000029c5f7e2905584c2cc2eebfd20ad15604c2a6d8ddef6bf2fe24e8eb1e2900482 |
 | stellar | recompensa | Claimable balance | POTENCIAL | 20.0000000 | XLMWRAPPED:GAUCPLSPBJKOSN7WZK6SDD2BYPQMC3YSWMLX4XXY7S4JPQFLJXEINDUS | https://horizon.stellar.org/claimable_balances/000000006b7d0781acf2dfba3b07350df7f81bb178280d523a9a50a6893b16263cf7f628 |
@@ -66,12 +66,13 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | ethereum | recuperacao | Aave Rescue Phase 1 — stkAAVE | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/stkAaveRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — USDT | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/usdtRescueMerkleTree.json |
 | ethereum | recuperacao | Aave Rescue Phase 1 — UNI | NÃO ELEGÍVEL | — | — | https://raw.githubusercontent.com/bgd-labs/rescue-mission-phase-1/2c15e1b1fbcf72aa3834e63f2efcd71f4f91a28f/js-scripts/maps/uniRescueMerkleTree.json |
+| externa | bounty | [Bounty Proposal $90] Gotify send-only integration with tests and demo | POTENCIAL | — | — | https://github.com/superplanehq/superplane/issues/10528 |
+| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | Optional FGS3 for final-table shove/fold spots with antes (Rust prototype) | POTENCIAL | — | — | https://github.com/MatthewPDingle/GTOpen/issues/679 |
 | externa | bounty | Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) | POTENCIAL | — | — | https://github.com/HiveForensics-AI/knolo-core/issues/294 |
 | externa | bounty | [bug] C backend: `match` expression emits /* unsupported: NoneType */ placeholder | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/3624 |
 | externa | bounty | Backlog: what is not finished | POTENCIAL | — | — | https://github.com/rohan2pt0/ai-cloud-cyber-range/issues/127 |
 | externa | bounty | [bug] C backend: `for i in range(0, n)` emits call to undeclared `range()` | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/3623 |
-| externa | cobertura | Pesquisa GitHub/Algora | CONFIRMADO | — | — | https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+bounty&sort=updated&per_page=12 |
 | externa | bounty | 🚨 Zero Day Pulse — Active Vulnerability Tracker | INDISPONÍVEL | — | — | https://github.com/peleduri/zero-day-pulse/issues/7 |
 | externa | bounty | [BOUNTY CLAIM] Proposal: Persian (Farsi) translation of main documentation and FAQ | POTENCIAL | — | — | https://github.com/NoFxAiOS/nofx/issues/1821 |
 | externa | bounty | Open Bug Bounty: $0.01 USDC Per Verified Reproducible Bug (Base Mainnet) | POTENCIAL | — | — | https://github.com/Pinchloaf/compute-on-demand-mainnet/issues/9 |
@@ -96,9 +97,6 @@ Saldo ≠ valor anunciado ≠ recompensa elegível ≠ dinheiro recebido. Não s
 | externa | bounty | [Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a JSON — US$50 | INDISPONÍVEL | — | — | https://github.com/firecrawl/firecrawl/issues/6679 |
 | externa | bounty | [Bounty Proposal][Docs] Thai (th) README + getting-started guide — $50 proposal | POTENCIAL | — | — | https://github.com/liana-banyan/librarian-mcp/issues/78 |
 | externa | bounty | Swarm health | INDISPONÍVEL | — | — | https://github.com/ethereum/pq-chain-analysis/issues/209 |
-| externa | bounty | Grant Application - Zcash Light-Client Metadata and Viewing-Key Safety Test Harness | POTENCIAL | — | — | https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/703 |
-| externa | bounty | [bounty] Python port — Kubernetes quota drift summary | POTENCIAL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2901 |
-| externa | bounty | [bounty] Linter reports 'mut' as unused variable for every 'let mut' | INDISPONÍVEL | — | — | https://github.com/bad-antics/lateralus-lang/issues/2866 |
 | solana | cobertura | Superteam Earn — agentes | INDISPONÍVEL | — | — | https://superteam.fun/api/agents/listings/live?take=20 |
 
 ## Recebimento sem gastos
@@ -151,12 +149,13 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **Aave Rescue Phase 1 — stkAAVE (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — USDT (ethereum)**: Endereço ausente da lista oficial desta distribuição.
 - **Aave Rescue Phase 1 — UNI (ethereum)**: Endereço ausente da lista oficial desta distribuição.
-- **Optional FGS3 for final-table shove/fold spots with antes (Rust prototype) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[bug] C backend: `match` expression emits /* unsupported: NoneType */ placeholder (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **Backlog: what is not finished (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
-- **[bug] C backend: `for i in range(0, n)` emits call to undeclared `range()` (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
+- **[Bounty Proposal $90] Gotify send-only integration with tests and demo (externa)**: Valor extraído do texto, sujeito a contexto. Probabilidades sem base calibrada: não estimáveis. Issue aberta não garante vaga nem pagamento.
 - **Pesquisa GitHub/Algora (externa)**: Algora detectada em issues públicas; não cobre catálogo completo ou API autenticada. Máximo 12 candidatos por execução.
+- **Optional FGS3 for final-table shove/fold spots with antes (Rust prototype) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[bug] C backend: `match` expression emits /* unsupported: NoneType */ placeholder (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **Backlog: what is not finished (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
+- **[bug] C backend: `for i in range(0, n)` emits call to undeclared `range()` (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **🚨 Zero Day Pulse — Active Vulnerability Tracker (externa)**: Bounty não reconfirmada no texto atual ou repositório arquivado.
 - **[BOUNTY CLAIM] Proposal: Persian (Farsi) translation of main documentation and FAQ (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Open Bug Bounty: $0.01 USDC Per Verified Reproducible Bug (Base Mainnet) (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
@@ -181,13 +180,10 @@ Limite de desembolso do proprietário: zero. Execução financeira automática: 
 - **[Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a JSON — US$50 (externa)**: HTTP 404 em api.github.com
 - **[Bounty Proposal][Docs] Thai (th) README + getting-started guide — $50 proposal (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
 - **Swarm health (externa)**: Bounty não reconfirmada no texto atual ou repositório arquivado.
-- **Grant Application - Zcash Light-Client Metadata and Viewing-Key Safety Test Harness (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[bounty] Python port — Kubernetes quota drift summary (externa)**: Issue continua aberta; valor reavaliado. Concorrência não reavaliada fora da janela de descoberta.
-- **[bounty] Linter reports 'mut' as unused variable for every 'let mut' (externa)**: HTTP 404 em api.github.com
 - **Superteam Earn — agentes (solana)**: Falta SUPERTEAM_API_KEY nos Actions Secrets; cadastro e vínculo humano não realizados.
 
 ## Operação
 
-Mudanças nesta execução: 12
+Mudanças nesta execução: 17
 Histórico: SQLite e branch treasure-data. Fontes com erro não equivalem a saldo zero.
 Notificações exigem Secrets. Nenhuma assinatura, transferência ou aprovação é executada.
